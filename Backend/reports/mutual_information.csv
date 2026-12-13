@@ -1,0 +1,11 @@
+Feature,MI Score
+credit_score,0.23454531743246765
+debt_to_income,0.10621015129429434
+loan_to_income,0.10422670817742286
+income,0.06302140624039043
+total_financial_obligation,0.06270801308233676
+existing_debt,0.044168117264614004
+loan_amount,0.01292570229280332
+age,0.006007597586124014
+employment_years,0.0
+previous_default,0.0

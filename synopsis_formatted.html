@@ -1,0 +1,1260 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+    @page {
+        size: A4;
+        margin: 25mm 20mm 25mm 25mm;
+    }
+    body {
+        font-family: 'Times New Roman', serif;
+        font-size: 11.5pt;
+        line-height: 1.35;
+        color: #222222;
+        margin: 0;
+        padding: 0;
+    }
+    .cover-page {
+        text-align: center;
+        page-break-after: always;
+        padding-top: 10px;
+    }
+    .cover-inst {
+        font-size: 14pt;
+        font-weight: bold;
+        color: #002060;
+        margin-bottom: 2px;
+    }
+    .cover-faculty {
+        font-size: 10.5pt;
+        font-weight: bold;
+        color: #003366;
+        margin-bottom: 14px;
+    }
+    .cover-report {
+        font-size: 12pt;
+        font-weight: bold;
+        color: #002060;
+        margin-bottom: 2px;
+    }
+    .cover-on {
+        font-size: 10pt;
+        font-weight: bold;
+        color: #666;
+        margin-bottom: 12px;
+    }
+    .cover-title {
+        font-size: 16pt;
+        font-weight: bold;
+        color: #002060;
+        line-height: 1.3;
+        margin-bottom: 20px;
+    }
+    .logo-box {
+        border: 1.5px solid #002060;
+        background-color: #F8FAFC;
+        padding: 12px;
+        margin: 15px auto;
+        width: 70%;
+        text-align: center;
+    }
+    .logo-text-main {
+        font-size: 10.5pt;
+        font-weight: bold;
+        color: #002060;
+    }
+    .logo-text-sub {
+        font-size: 9.5pt;
+        font-style: italic;
+        color: #555;
+    }
+    .cover-submitted-to {
+        font-size: 10.5pt;
+        margin-top: 16px;
+        margin-bottom: 2px;
+    }
+    .cover-univ {
+        font-size: 11.5pt;
+        font-weight: bold;
+        color: #002060;
+        margin-bottom: 2px;
+    }
+    .cover-degree-note {
+        font-size: 10pt;
+        font-style: italic;
+        margin-bottom: 2px;
+    }
+    .cover-degree {
+        font-size: 12pt;
+        font-weight: bold;
+        color: #002060;
+        margin-bottom: 2px;
+    }
+    .cover-dept {
+        font-size: 10.5pt;
+        font-weight: bold;
+        color: #003366;
+        margin-bottom: 16px;
+    }
+    .info-table {
+        width: 100%;
+        margin-top: 10px;
+        margin-bottom: 20px;
+        border: none;
+    }
+    .info-table td {
+        border: none;
+        padding: 4px;
+        vertical-align: top;
+    }
+    .cover-footer {
+        font-size: 10.5pt;
+        font-weight: bold;
+        margin-top: 15px;
+        line-height: 1.3;
+    }
+    .chapter-heading {
+        font-size: 15pt;
+        font-weight: bold;
+        color: #002060;
+        border-bottom: 2px solid #002060;
+        padding-bottom: 4px;
+        margin-top: 22px;
+        margin-bottom: 10px;
+        page-break-before: always;
+    }
+    .section-heading {
+        font-size: 13pt;
+        font-weight: bold;
+        color: #003366;
+        margin-top: 14px;
+        margin-bottom: 6px;
+        page-break-after: avoid;
+    }
+    p {
+        margin-top: 0;
+        margin-bottom: 6px;
+        text-align: justify;
+    }
+    .table-container {
+        margin: 10px 0 14px 0;
+        width: 100%;
+    }
+    table.content-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 8px 0;
+    }
+    table.content-table th {
+        background-color: #002060;
+        color: #FFFFFF;
+        font-weight: bold;
+        font-size: 9.5pt;
+        padding: 6px 8px;
+        border: 1px solid #002060;
+        text-align: left;
+    }
+    table.content-table td {
+        border: 1px solid #CBD5E1;
+        padding: 5px 8px;
+        font-size: 9.5pt;
+        vertical-align: top;
+    }
+    table.content-table tr:nth-child(even) td {
+        background-color: #F8FAFC;
+    }
+    .fig-container {
+        text-align: center;
+        margin: 14px 0;
+        page-break-inside: avoid;
+    }
+    .fig-img {
+        max-width: 95%;
+        height: auto;
+        border: 1px solid #CBD5E1;
+        padding: 4px;
+        background: #FFFFFF;
+    }
+    .fig-caption {
+        font-size: 10pt;
+        font-weight: bold;
+        color: #002060;
+        margin-top: 6px;
+        margin-bottom: 2px;
+    }
+    .fig-note {
+        font-size: 9pt;
+        font-style: italic;
+        color: #555555;
+        margin-top: 2px;
+        margin-bottom: 10px;
+    }
+    .page-break {
+        page-break-before: always;
+    }
+</style>
+</head>
+<body>
+
+    <div class="cover-page">
+        <div class="cover-inst">SHRI RAM GROUP OF INSTITUTIONS (SRGI), JABALPUR</div>
+        <div class="cover-faculty">FACULTY OF ENGINEERING &amp; TECHNOLOGY</div>
+        <div class="cover-report">A MINOR PROJECT REPORT (SYNOPSIS)</div>
+        <div class="cover-on">ON</div>
+        <div class="cover-title">AI-POWERED BANKING CREDIT RISK INTELLIGENCE &amp;<br>DECISION SUPPORT SYSTEM</div>
+        
+        <div class="logo-box">
+            <div class="logo-text-main">[ OFFICIAL COLLEGE LOGO / EMBLEM ]</div>
+            <div class="logo-text-sub">Shri Ram Group of Institutions, Jabalpur (M.P.)</div>
+        </div>
+
+        <div class="cover-submitted-to">Submitted to</div>
+        <div class="cover-univ">Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (M.P.)</div>
+        <div class="cover-degree-note">in partial fulfilment of the requirements for the award of the degree of</div>
+        <div class="cover-degree">BACHELOR OF TECHNOLOGY</div>
+        <div class="cover-dept">(ARTIFICIAL INTELLIGENCE AND DATA SCIENCE)</div>
+
+        <table class="info-table">
+            <tr>
+                <td style="text-align: left; width: 50%;">
+                    <strong style="color: #002060;">SUBMITTED BY:</strong><br>
+                    <strong>Saurabh Sen</strong> | Roll No.: 0228AS241027<br>
+                    <strong>Palak Rai</strong> | Roll No.: 0228AS241018
+                </td>
+                <td style="text-align: right; width: 50%;">
+                    <strong style="color: #002060;">UNDER THE GUIDANCE OF:</strong><br>
+                    <strong>Ms. Swati Thakur</strong><br>
+                    Assistant Professor<br>
+                    Dept. of Artificial Intelligence &amp; Data Science
+                </td>
+            </tr>
+        </table>
+
+        <div class="cover-footer">
+            <span style="color: #002060;">DEPARTMENT OF ARTIFICIAL INTELLIGENCE AND DATA SCIENCE</span><br>
+            SHRI RAM GROUP OF INSTITUTIONS (SRGI), JABALPUR (M.P.)<br>
+            <span style="color: #003366;">Academic Session: 2026–2027</span>
+        </div>
+    </div>
+    <div class="chapter-heading">CERTIFICATE</div>
+<p>This is to certify that the minor project synopsis entitled “AI-Powered Banking Credit Risk Intelligence & Decision Support System” is submitted by the following students in partial fulfilment of the requirements for the award of the degree of Bachelor of Technology in Artificial Intelligence and Data Science:</p>
+<p><strong>Saurabh Sen (Roll No.:</strong> 0228AS241027)</p>
+<p><strong>Palak Rai (Roll No.:</strong> 0228AS241018)</p>
+<p>The work described in this synopsis has been carried out by the students under the guidance and supervision of the undersigned. To the best of my knowledge, this work is suitable for consideration as a minor project submission.</p>
+<p><strong>Project Guide:</strong> Ms. Swati Thakur, Assistant Professor       Head of Department: __________________________</p>
+<p>Department of AI & DS                                      Shri Ram Group of Institutions, Jabalpur</p>
+<p><strong>Date:</strong> ____________________                              Seal: ____________________</p>
+<div class="chapter-heading">CERTIFICATE OF APPROVAL</div>
+<p>The minor project synopsis entitled “AI-Powered Banking Credit Risk Intelligence & Decision Support System”, submitted by Saurabh Sen and Palak Rai, is presented for evaluation as a study of an engineering problem in the field of Artificial Intelligence and Data Science.</p>
+<p>The approval of this synopsis indicates acceptance for academic evaluation. It does not necessarily imply endorsement of every statement, opinion, or conclusion contained in the report.</p>
+<p><strong>Internal Examiner:</strong> __________________________</p>
+<p><strong>External Examiner:</strong> __________________________</p>
+<p><strong>Date:</strong> ____________________</p>
+<div class="chapter-heading">DECLARATION</div>
+<p>We hereby declare that the project synopsis entitled “AI-Powered Banking Credit Risk Intelligence & Decision Support System”, submitted in partial fulfilment of the requirements for the award of the degree of Bachelor of Technology in Artificial Intelligence and Data Science at Rajiv Gandhi Proudyogiki Vishwavidyalaya, Bhopal (M.P.), is based on the work carried out by us under the guidance of our project guide.</p>
+<p>We further declare that this work has not been submitted previously, in whole or in part, for the award of any other degree or diploma. Sources consulted during the study and development of the project are acknowledged in the bibliography.</p>
+<p><strong>Place:</strong> Jabalpur
+Date: ____________________</p>
+<p><strong>Saurabh Sen | Roll No.:</strong> 0228AS241027
+Signature: ____________________</p>
+<p><strong>Palak Rai | Roll No.:</strong> 0228AS241018
+Signature: ____________________</p>
+<div class="chapter-heading">FORWARD</div>
+<p>I hereby forward the minor project synopsis entitled “AI-Powered Banking Credit Risk Intelligence & Decision Support System”, submitted by Saurabh Sen and Palak Rai, in partial fulfilment of the requirements for the award of the degree of Bachelor of Technology in Artificial Intelligence and Data Science.</p>
+<p><strong>Place:</strong> Jabalpur
+Date: ____________________</p>
+<p>______________________________
+                                      Head of Department
+                                      Department of Artificial Intelligence and Data Science
+                                      Shri Ram Group of Institutions, Jabalpur</p>
+<div class="chapter-heading">ACKNOWLEDGEMENT</div>
+<p>We express our sincere gratitude to Shri Ram Group of Institutions, Jabalpur, for providing the academic environment and facilities required to undertake this minor project.</p>
+<p>We are thankful to the Head of the Department and our project guide for their valuable guidance, encouragement, and constructive suggestions throughout the planning and development of this project. Their feedback has helped us understand the credit-risk problem and improve the proposed system.</p>
+<p>We also thank our faculty members, classmates, and everyone who directly or indirectly supported us during the preparation of this synopsis and development of the prototype.</p>
+<p><strong>Saurabh Sen
+Palak Rai
+Place:</strong> Jabalpur
+Date: ____________________</p>
+<div class="chapter-heading">ABSTRACT</div>
+<p>Credit risk is the possibility that a borrower may fail to meet repayment obligations according to agreed terms. It is a major concern for banks and lending institutions because inaccurate risk assessment can contribute to loan losses, inefficient allocation of capital, and weak portfolio quality. Traditional credit assessment commonly relies on credit history, income, repayment behaviour, liabilities, and analyst judgement. Although these factors remain important, reviewing several variables manually can be time-consuming and may not reveal complex relationships among them.</p>
+<p>This project presents BankRisk AI, an academic web-based decision support prototype that applies machine learning to borrower credit-risk assessment. The system uses a Random Forest classification model trained on a project dataset and exposes prediction functionality through a Python FastAPI backend. A React-based frontend provides an interactive dashboard, while SQLite is used for application data storage. The system is designed to receive borrower and loan-related attributes, prepare model inputs, generate a predicted risk category with probability information, and present the output in a user-friendly form.</p>
+<p>The proposed platform also brings together supporting analytical modules: financial health analysis, explainable risk insights, what-if simulation, counterfactual suggestions, portfolio analytics, fraud-risk indicators, and basic model monitoring. These modules are intended to help users explore risk factors and understand model outputs rather than automatically approve or reject real loan applications.</p>
+<p>The synopsis discusses the problem background, research context, existing limitations, proposed solution, objectives, system architecture, functional and non-functional requirements, feasibility, module design, data flow, database concepts, testing approach, expected outcomes, limitations, and future scope. The prototype is an educational demonstration and has not been validated for real banking decisions.</p>
+<p><strong>Keywords:</strong> Credit Risk, Credit Scoring, Machine Learning, Random Forest, Explainable AI, FastAPI, React, Decision Support System.</p>
+<div class="chapter-heading">TABLE OF CONTENTS</div>
+<table class="content-table">
+<tr>
+<th>[ OFFICIAL COLLEGE LOGO / EMBLEM ]<br>Shri Ram Group of Institutions, Jabalpur (M.P.)</th>
+</tr>
+</table>
+<div class="chapter-heading">1. INTRODUCTION</div>
+<p>Banking institutions perform an important role in the economy by accepting deposits and providing credit to individuals, small businesses, and large organisations. Lending supports consumption, entrepreneurship, housing, education, and business expansion. However, every lending decision involves uncertainty: a borrower may be unable or unwilling to repay the principal and interest as scheduled. This uncertainty is referred to as credit risk.</p>
+<p>Credit risk management involves identifying, measuring, monitoring, and controlling the risk of loss arising from a borrower's failure to meet contractual obligations. An effective credit assessment process considers multiple aspects of a borrower, including income stability, employment, existing debt, repayment history, credit utilisation, loan amount, loan tenure, and broader economic conditions.</p>
+<p>The growth of digital banking and financial technology has increased the availability of structured data and computational tools. Machine learning can analyse patterns across multiple variables and may identify non-linear relationships that are difficult to capture through simple rules. Nevertheless, model performance alone is not sufficient in a high-impact domain such as lending. Fairness, explainability, data quality, privacy, stability, and human oversight must also be considered.</p>
+<p>BankRisk AI is developed as a student project to demonstrate how a machine-learning model and web application can be combined into a unified credit-risk decision-support prototype. It is not a production banking system and does not replace a bank's credit policy, regulatory controls, or qualified credit officers.</p>
+<div class="section-heading">1.1 Background of Credit Risk</div>
+<p>A credit event may occur when a borrower misses a scheduled payment, defaults on a loan, restructures obligations, or otherwise fails to meet agreed repayment terms. Credit risk can arise in retail lending, mortgages, credit cards, small-business lending, and corporate finance. Banks therefore need methods to estimate the likelihood and potential impact of borrower default.</p>
+<p>Credit scoring converts borrower information into a score, grade, or risk category. Traditional scorecards often use statistical techniques such as logistic regression and carefully designed rules. Machine-learning approaches extend this by modelling complex interactions and ranking patterns in historical data. The choice of method should reflect the purpose, data size, interpretability needs, and validation requirements of the institution.</p>
+<div class="section-heading">1.2 Problem Statement</div>
+<p>The central problem addressed by this project is the difficulty of consolidating multiple borrower and loan attributes into a consistent, understandable preliminary risk assessment. Manual review can be repetitive and may not provide a single integrated view of predicted risk, financial indicators, and supporting analysis. In addition, a prediction presented without explanation may be difficult for a user to interpret.</p>
+<p>Therefore, the project aims to develop a web-based prototype that accepts borrower-related inputs, uses a trained machine-learning classifier to estimate a credit-risk category, and presents the output together with selected analytical modules. The system is designed to support understanding and demonstration, not to make autonomous lending decisions.</p>
+<div class="section-heading">1.3 MOTIVATION AND NEED</div>
+<p>The motivation for BankRisk AI comes from the need to demonstrate an end-to-end applied AI solution rather than an isolated machine-learning notebook. A practical AI system needs a user interface, backend services, data storage, model integration, input validation, output visualisation, and a basic security structure. Combining these elements makes the project relevant to both data science and software engineering.</p>
+<p>A second motivation is the need to communicate model outputs. A numerical probability or risk label can be misleading when shown without context. Users need to understand which inputs were considered, what the model output means, and what the system cannot guarantee. The project therefore includes explanatory and simulation-oriented features as supporting tools.</p>
+<div class="section-heading">1.4 AIM AND OBJECTIVES</div>
+<p><strong>Aim:</strong> To design and implement a web-based AI decision support prototype that estimates borrower credit risk using machine learning and presents related risk information through an interactive dashboard.</p>
+<p>Study the credit-risk assessment problem and relevant machine-learning approaches.</p>
+<p>Prepare borrower and loan-related features for model input.</p>
+<p>Train and integrate a Random Forest classification model.</p>
+<p>Develop REST APIs using FastAPI for prediction and supporting application functions.</p>
+<p>Develop a React frontend for authentication, dashboard navigation, data entry, and result visualisation.</p>
+<p>Store application and customer-related records using SQLite and SQLAlchemy.</p>
+<p>Provide supporting modules for financial health, explainability, what-if analysis, counterfactual suggestions, portfolio analytics, fraud-risk signals, and model monitoring.</p>
+<p>Document system requirements, design, limitations, and possible future improvements.</p>
+<div class="section-heading">1.5 SCOPE OF THE PROJECT</div>
+<p>The project scope covers an academic prototype with a limited dataset and a selected set of borrower-related attributes. It includes model training and prediction, a web-based interface, backend API integration, database connectivity, and selected analytical modules. The prototype demonstrates the technical workflow from user input to model output.</p>
+<p>The project does not include direct integration with real bank systems, credit bureaus, payment gateways, government identity databases, or live financial accounts. It does not provide a legally valid credit score, approve or reject loans, guarantee default prediction, or replace human review. The training dataset and outputs must be treated as educational and illustrative unless independently validated.</p>
+<div class="section-heading">1.6 INTENDED USERS</div>
+<p>Students and academic evaluators reviewing an applied AI/ML system.</p>
+<p>Demonstration users exploring the workflow of credit-risk prediction.</p>
+<p>Analysts interested in how borrower attributes can be summarised in a dashboard.</p>
+<p>Developers studying the integration of machine learning with a full-stack application.</p>
+<div class="chapter-heading">2. LITERATURE REVIEW AND RESEARCH CONTEXT</div>
+<p>Credit scoring has traditionally used statistical methods to estimate the relationship between borrower characteristics and repayment outcomes. Logistic regression has been widely used because it is comparatively interpretable, can produce probability estimates, and supports structured scorecard development. Decision trees and other statistical learning methods have also been studied for classification tasks.</p>
+<p>Recent research has explored machine-learning methods such as Random Forest, gradient boosting, support vector machines, neural networks, and ensemble learning. These methods can model non-linear relationships and interactions among borrower variables. However, their usefulness depends on representative data, sound validation, calibration, stability, and careful deployment.</p>
+<p>Research also highlights that predictive accuracy is only one dimension of a credit-risk model. Explainability, fairness, robustness, data governance, and monitoring are important because credit decisions can materially affect individuals and businesses.</p>
+<div class="section-heading">2.1 Traditional Credit Assessment</div>
+<p>Traditional assessment often combines a credit officer's review with structured scorecards and lending policy rules. Typical variables include repayment history, outstanding debt, income, employment stability, loan-to-value ratio, and credit history length. The approach can be transparent when the rules and scorecard are documented. However, manual review may take time and rule-based systems may not capture every interaction among variables.</p>
+<div class="section-heading">2.2 Machine Learning in Credit Scoring</div>
+<p>Machine-learning methods learn patterns from labelled historical examples. In a binary classification setting, a model may estimate whether a record belongs to a lower-risk or higher-risk class according to the labels used during training. In credit applications, the meaning of the target label, observation window, default definition, and data sampling strategy must be carefully specified.</p>
+<p>A 2025 systematic review of machine-learning-powered financial credit scoring discusses the breadth of ML approaches and the importance of appropriate modelling procedures and interpretability. A 2024 review of consumer credit-risk modelling similarly emphasises the potential of ML while noting the need for interpretability and careful application. These findings support the use of ML as an analytical aid, while cautioning against treating a model as automatically reliable.</p>
+<div class="section-heading">2.3 Random Forest</div>
+<p>Random Forest is an ensemble learning algorithm that constructs multiple decision trees using randomised samples of training observations and feature subsets. For classification, the trees produce class predictions and the ensemble combines them, commonly through voting or averaged class probabilities. Randomisation helps reduce the variance associated with a single decision tree.</p>
+<p>Random Forest is selected in this project because it is suitable for tabular classification, can model non-linear patterns, and is available through the scikit-learn library. It also provides feature-importance tools that can support preliminary interpretation. However, feature importance is not a causal explanation and must not be interpreted as proof that changing a feature will change a borrower's real-world creditworthiness.</p>
+<div class="section-heading">2.4 Explainability, Fairness and Governance</div>
+<p>Explainable AI methods attempt to make model behaviour more understandable. Global explanations describe patterns across a dataset, while local explanations focus on an individual prediction. Feature importance, permutation importance, SHAP, and LIME are examples discussed in the wider literature. Explanation outputs should be validated because an explanation method can be unstable or misleading when inputs are correlated or data are outside the training distribution.</p>
+<p>Fairness requires examining whether model errors or outcomes differ across relevant groups and whether the data or features encode historical disadvantage. A student prototype may not have sufficient representative data to establish fairness. It should therefore document this as a limitation rather than claim that the model is unbiased.</p>
+<div class="section-heading">2.5 Research Gap</div>
+<p>The research and practical context suggests a gap between a model-only demonstration and a usable decision-support workflow. A notebook may produce a prediction but does not necessarily provide authentication, input validation, a web interface, persistent records, explanatory views, or an integrated workflow. BankRisk AI addresses this educational gap by integrating model inference with a full-stack dashboard and supporting analysis modules.</p>
+<p>The project does not claim to solve all operational or regulatory challenges identified in research. Instead, it demonstrates a prototype architecture and identifies fairness, calibration, out-of-time validation, security, and monitoring as areas requiring further work.</p>
+<div class="chapter-heading">3. EXISTING SYSTEM AND PROPOSED SOLUTION</div>
+<div class="section-heading">3.1 EXISTING SYSTEM</div>
+<p>In a conventional lending workflow, applicants provide personal, employment, financial, and loan-related information. The lender checks identity and supporting documents, obtains credit-history information where permitted, applies policy rules, and evaluates repayment capacity. A credit officer or automated scorecard may then assess the application. The decision may also depend on collateral, loan purpose, internal policy, and regulatory requirements.</p>
+<p>A basic academic credit-scoring implementation may consist of a dataset, a machine-learning notebook, and a prediction script. Such a solution can demonstrate model training but may not provide an integrated interface or a workflow suitable for non-technical users.</p>
+<div class="section-heading">3.2 LIMITATIONS / PROBLEM AREAS</div>
+<p><strong>Fragmented information:</strong> borrower attributes, loan details, and analytical outputs may be reviewed in separate tools.</p>
+<p><strong>Manual effort:</strong> repeated data entry and review can increase processing time.</p>
+<p><strong>Limited pattern discovery:</strong> fixed rules may not capture complex non-linear interactions in data.</p>
+<p><strong>Low interpretability:</strong> a model label without context may be difficult to understand.</p>
+<p><strong>Limited scenario analysis:</strong> users may not be able to explore how changed inputs affect a model output.</p>
+<p><strong>Poor visibility across records:</strong> individual assessment may not provide a consolidated portfolio view.</p>
+<p><strong>Model lifecycle risk:</strong> performance can change when borrower populations or economic conditions change.</p>
+<div class="section-heading">3.3 PROPOSED SOLUTION</div>
+<p>BankRisk AI proposes a modular web application that connects a React user interface to a FastAPI backend and a trained Random Forest model. The user submits selected borrower and loan attributes. The backend validates the request, prepares the required features, and invokes the model. The response includes a predicted class and probability-related information, which the frontend displays in the dashboard.</p>
+<p>Supporting modules extend the demonstration beyond a single prediction screen. Financial health analysis summarises selected financial ratios; explainability presents information about factors associated with the output; what-if simulation allows users to explore alternative input values; counterfactual suggestions identify possible model-input changes; portfolio analytics summarises multiple records; fraud-risk signals highlight selected indicators for review; and model monitoring provides basic model-related status information.</p>
+<div class="section-heading">3.4 PROBLEM–SOLUTION MAPPING</div>
+<table class="content-table">
+<tr>
+<th>SUBMITTED BY:<br>Saurabh Sen | Roll No.: 0228AS241027<br>Palak Rai | Roll No.: 0228AS241018</th>
+<th>UNDER THE GUIDANCE OF:<br>Ms. Swati Thakur<br>Assistant Professor<br>Dept. of Artificial Intelligence & Data Science</th>
+</tr>
+</table>
+<div class="section-heading">3.5 ADVANTAGES</div>
+<p>Unified full-stack demonstration of data science and software development.</p>
+<p>Modular structure makes it easier to test and extend individual functions.</p>
+<p>Interactive dashboard presents outputs in a user-friendly way.</p>
+<p>Authentication and role-based page access provide a basic access-control layer.</p>
+<p>The project documents limitations and does not present predictions as guaranteed financial outcomes.</p>
+<div class="section-heading">3.6 USE CASES AND APPLICATION SCENARIOS</div>
+<p>Scenario 1 – Individual borrower review: An authenticated user enters borrower and loan details and requests a prediction. The backend returns the model output and the dashboard displays the risk category and probability information.</p>
+<p>Scenario 2 – Financial health review: The user views selected income, expense, savings, and debt indicators to understand the financial profile represented by the submitted data.</p>
+<p><strong>Scenario 3 – Scenario exploration:</strong> The user changes one or more input values in the what-if module and compares the model response. The output is a model simulation, not a guarantee that a real-world loan outcome will change.</p>
+<p><strong>Scenario 4 – Portfolio overview:</strong> The user reviews aggregated information across available customer records. Portfolio metrics are only as reliable as the underlying records and should not be interpreted as a complete bank portfolio report.</p>
+<p><strong>Scenario 5 – Administrative access:</strong> A user with the required role may access protected administrative pages. The backend must enforce permissions for protected operations; hiding a page in the frontend alone is not sufficient security.</p>
+<div class="section-heading">3.7 PROJECT BOUNDARIES</div>
+<p>The project is a prototype developed for academic evaluation. It uses a project dataset and local database and does not connect to a bank's core banking platform or live credit bureau. The model output is not a certified credit score and should not be used for actual loan approval, pricing, collections, or adverse decisions.</p>
+<p>The prototype's fraud-risk indicators are signals for further inspection rather than fraud determinations. Similarly, a what-if or counterfactual output describes how the model responds to altered inputs; it does not establish that a borrower can realistically or ethically change those attributes.</p>
+<div class="section-heading">3.8 ASSUMPTIONS</div>
+<p>Input values supplied by the user are assumed to be in the expected format and units.</p>
+<p>The model file and required dependencies are available to the backend at runtime.</p>
+<p>The training labels and features in the academic dataset are assumed to be usable for demonstration.</p>
+<p>The application is operated in a controlled academic environment.</p>
+<p>Any future use with real personal or financial data requires privacy, security, legal, and governance review.</p>
+<div class="chapter-heading">4. SYSTEM REQUIREMENTS AND FEASIBILITY</div>
+<div class="section-heading">4.1 FUNCTIONAL REQUIREMENTS</div>
+<table class="content-table">
+<tr>
+<th>Section</th>
+<th>Title</th>
+</tr>
+<tr>
+<td>Preliminary Pages</td>
+<td>Cover, certificates, declaration, acknowledgement, abstract</td>
+</tr>
+<tr>
+<td>1</td>
+<td>Introduction and Problem Background</td>
+</tr>
+<tr>
+<td>1.1</td>
+<td>Background of Credit Risk</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>Problem Statement</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>Motivation and Need</td>
+</tr>
+<tr>
+<td>1.4</td>
+<td>Aim and Objectives</td>
+</tr>
+<tr>
+<td>1.5</td>
+<td>Scope and Intended Users</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Literature Review and Research Context</td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>Traditional Credit Assessment</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>Machine Learning in Credit Scoring</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td>Random Forest for Classification</td>
+</tr>
+<tr>
+<td>2.4</td>
+<td>Explainability, Fairness and Governance</td>
+</tr>
+<tr>
+<td>2.5</td>
+<td>Research Gap</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Existing System and Proposed Solution</td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>Existing System</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>Limitations of Existing Approach</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>Proposed System</td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>Advantages and Use Cases</td>
+</tr>
+<tr>
+<td>4</td>
+<td>System Requirements and Feasibility</td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>Functional Requirements</td>
+</tr>
+<tr>
+<td>4.2</td>
+<td>Non-Functional Requirements</td>
+</tr>
+<tr>
+<td>4.3</td>
+<td>Hardware and Software Requirements</td>
+</tr>
+<tr>
+<td>4.4</td>
+<td>Feasibility Study</td>
+</tr>
+<tr>
+<td>5</td>
+<td>System Design and Methodology</td>
+</tr>
+<tr>
+<td>5.1</td>
+<td>Architecture</td>
+</tr>
+<tr>
+<td>5.2</td>
+<td>Data and Feature Preparation</td>
+</tr>
+<tr>
+<td>5.3</td>
+<td>Model Development</td>
+</tr>
+<tr>
+<td>5.4</td>
+<td>Prediction Workflow</td>
+</tr>
+<tr>
+<td>5.5</td>
+<td>API and Frontend Workflow</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Modules and Functional Description</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Data Flow, Database and UML Design</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Implementation Details</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Testing and Evaluation Plan</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Expected Results, Limitations and Future Scope</td>
+</tr>
+<tr>
+<td>11</td>
+<td>SWOT Analysis</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Conclusion</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Bibliography</td>
+</tr>
+</table>
+<div class="section-heading">4.2 NON-FUNCTIONAL REQUIREMENTS</div>
+<p><strong>Usability:</strong> the interface should use clear labels, navigation, and understandable output descriptions.</p>
+<p><strong>Performance:</strong> ordinary requests should complete within a reasonable time on the development machine and dataset.</p>
+<p><strong>Reliability:</strong> invalid inputs and unavailable model resources should produce controlled error responses.</p>
+<p><strong>Security:</strong> authentication, password hashing, token handling, and role checks should protect relevant application routes.</p>
+<p><strong>Maintainability:</strong> backend routes, frontend pages, and model logic should be organised into separate modules.</p>
+<p><strong>Scalability:</strong> the modular design should permit future replacement of local storage and extension of APIs.</p>
+<p><strong>Data integrity:</strong> database operations should preserve valid records and enforce appropriate constraints.</p>
+<p><strong>Transparency:</strong> the interface should distinguish model estimates from factual or guaranteed outcomes.</p>
+<div class="section-heading">4.3 HARDWARE REQUIREMENTS</div>
+<table class="content-table">
+<tr>
+<th>Problem Area</th>
+<th>Proposed Project Response</th>
+<th>Expected Benefit</th>
+</tr>
+<tr>
+<td>Scattered borrower information</td>
+<td>Customer and loan views in one web application</td>
+<td>More consolidated review</td>
+</tr>
+<tr>
+<td>Manual preliminary assessment</td>
+<td>ML-based risk prediction from entered features</td>
+<td>Faster illustrative screening</td>
+</tr>
+<tr>
+<td>Hard-to-understand model output</td>
+<td>Risk probability visualisation and explanation module</td>
+<td>Improved understanding</td>
+</tr>
+<tr>
+<td>No scenario exploration</td>
+<td>What-if simulation and counterfactual module</td>
+<td>Explore sensitivity to inputs</td>
+</tr>
+<tr>
+<td>Limited portfolio overview</td>
+<td>Portfolio analytics module</td>
+<td>Aggregate visibility</td>
+</tr>
+<tr>
+<td>Need for ongoing observation</td>
+<td>Basic model-monitoring module</td>
+<td>Awareness of model status</td>
+</tr>
+</table>
+<div class="section-heading">4.4 SOFTWARE REQUIREMENTS</div>
+<table class="content-table">
+<tr>
+<th>ID</th>
+<th>Functional Requirement</th>
+</tr>
+<tr>
+<td>FR-01</td>
+<td>The system shall allow a user to register or log in.</td>
+</tr>
+<tr>
+<td>FR-02</td>
+<td>The system shall restrict protected pages to authenticated users.</td>
+</tr>
+<tr>
+<td>FR-03</td>
+<td>The system shall allow authorised users to view customer records.</td>
+</tr>
+<tr>
+<td>FR-04</td>
+<td>The system shall accept borrower and loan-related input fields.</td>
+</tr>
+<tr>
+<td>FR-05</td>
+<td>The system shall validate required fields before prediction.</td>
+</tr>
+<tr>
+<td>FR-06</td>
+<td>The system shall invoke the trained model for a prediction request.</td>
+</tr>
+<tr>
+<td>FR-07</td>
+<td>The system shall return a predicted risk class and probability information where available.</td>
+</tr>
+<tr>
+<td>FR-08</td>
+<td>The system shall display prediction information on the frontend.</td>
+</tr>
+<tr>
+<td>FR-09</td>
+<td>The system shall provide supporting financial-health and explanation views.</td>
+</tr>
+<tr>
+<td>FR-10</td>
+<td>The system shall provide what-if and counterfactual exploration features.</td>
+</tr>
+<tr>
+<td>FR-11</td>
+<td>The system shall provide portfolio and fraud-signal views where supported by data.</td>
+</tr>
+<tr>
+<td>FR-12</td>
+<td>The system shall provide basic model-monitoring information.</td>
+</tr>
+</table>
+<div class="section-heading">4.5 FEASIBILITY STUDY</div>
+<p>Technical Feasibility</p>
+<p>The project is technically feasible because the required technologies are widely used and have open-source distributions. Python supports data processing and model development; scikit-learn provides the Random Forest implementation; FastAPI provides API development; React supports the user interface; and SQLite provides lightweight local persistence. The application can be developed and demonstrated on a standard laptop.</p>
+<p>Economic Feasibility</p>
+<p>The prototype can be developed using open-source tools, reducing software licensing expenses. The main resources are a computer, internet access, and development time. If deployed publicly, hosting, domain, managed database, monitoring, and backup services may introduce costs. Free-tier services may have limitations and should not be assumed to provide production-grade availability.</p>
+<p>Operational Feasibility</p>
+<p>The dashboard is intended for users with basic computer knowledge. Clear forms, navigation, and visual outputs reduce the need for direct interaction with Python scripts. Training and user documentation would still be required before use by an operational team.</p>
+<p>Schedule Feasibility</p>
+<p>The work is divided into manageable stages: problem study, dataset preparation, model development, backend API development, frontend integration, testing, documentation, and demonstration. A modular approach allows the team to complete and verify components incrementally.</p>
+<p>Legal, Ethical and Data Feasibility</p>
+<p>Real financial and personal data require lawful collection, clear purpose limitation, appropriate access controls, secure storage, and retention policies. A real credit-risk model also requires assessment of fairness, explainability, robustness, and applicable financial regulations. The current academic prototype should use synthetic or appropriately authorised data and should not be used to make actual credit decisions.</p>
+<div class="section-heading">4.6 RISK ANALYSIS</div>
+<table class="content-table">
+<tr>
+<th>Component</th>
+<th>Minimum / Suggested Requirement</th>
+</tr>
+<tr>
+<td>Processor</td>
+<td>Modern dual-core processor or better</td>
+</tr>
+<tr>
+<td>RAM</td>
+<td>4 GB minimum; 8 GB or more recommended</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>At least 2 GB free for code, packages, and data</td>
+</tr>
+<tr>
+<td>Display</td>
+<td>1366 × 768 or higher recommended</td>
+</tr>
+<tr>
+<td>Network</td>
+<td>Internet for package installation and documentation</td>
+</tr>
+</table>
+<div class="chapter-heading">5. SYSTEM DESIGN AND METHODOLOGY</div>
+<div class="section-heading">5.1 OVERALL ARCHITECTURE</div>
+<p>BankRisk AI follows a layered client-server architecture. The presentation layer is a React application running in a web browser. It collects user input, manages navigation, and visualises API responses. The application layer is implemented with FastAPI and contains authentication, validation, customer operations, prediction routes, and supporting analytical endpoints. The data layer uses SQLite through SQLAlchemy. The machine-learning layer loads a previously trained Random Forest model and performs inference.</p>
+<table class="content-table">
+<tr>
+<th>Layer</th>
+<th>Technology / Tool</th>
+<th>Purpose</th>
+</tr>
+<tr>
+<td>Operating System</td>
+<td>Windows 10/11 or compatible</td>
+<td>Development environment</td>
+</tr>
+<tr>
+<td>Frontend</td>
+<td>React, Vite, JavaScript</td>
+<td>User interface</td>
+</tr>
+<tr>
+<td>Backend</td>
+<td>Python, FastAPI, Uvicorn</td>
+<td>REST API and application logic</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>SQLite, SQLAlchemy</td>
+<td>Application data persistence</td>
+</tr>
+<tr>
+<td>ML/Data</td>
+<td>scikit-learn, NumPy, pandas</td>
+<td>Model training and data preparation</td>
+</tr>
+<tr>
+<td>HTTP Client</td>
+<td>Axios</td>
+<td>Frontend-backend requests</td>
+</tr>
+<tr>
+<td>Development</td>
+<td>VS Code, Git, GitHub</td>
+<td>Coding and version control</td>
+</tr>
+</table>
+<div class="section-heading">5.2 DATA FLOW OVERVIEW</div>
+<p>The user authenticates and opens the prediction module. The frontend collects the required attributes and sends a request to the backend. FastAPI validates the request schema and checks that required values are present. The application prepares the feature vector in the order expected by the trained model. The model produces a class prediction and, where supported, probability estimates. The API formats the response and returns it to React. The frontend presents the result and related information.</p>
+<div class="section-heading">5.3 DATASET AND DATA UNDERSTANDING</div>
+<p>A credit-risk model learns from examples containing input features and a target label. Possible feature categories include customer demographics where legally and ethically appropriate, employment stability, income, loan amount, loan tenure, existing debt, credit history, missed payments, and repayment outcomes. The exact variables used in the current prototype must match the training script and model input schema.</p>
+<p>The project has previously used a synthetic dataset of approximately 1,000 records for model training and demonstration. Synthetic data can help test the software pipeline but may not represent the distribution, complexity, or bias patterns of actual bank customers. Results obtained from synthetic data should therefore not be presented as evidence of real-world predictive performance.</p>
+<div class="section-heading">5.4 DATA PREPROCESSING</div>
+<p>Inspect columns, data types, ranges, and missing values.</p>
+<p>Separate input features from the target label.</p>
+<p>Convert categorical values into the representation expected by the model.</p>
+<p>Check numerical values for invalid ranges and inconsistent units.</p>
+<p>Split data into training and test subsets before model fitting.</p>
+<p>Fit preprocessing steps only on training data to reduce leakage.</p>
+<p>Apply the same preprocessing logic at prediction time as used during training.</p>
+<div class="section-heading">5.5 MACHINE-LEARNING MODEL DEVELOPMENT</div>
+<p>The current prototype uses a Random Forest classifier. During training, multiple decision trees are built from randomised samples of the training data. At prediction time, the trees contribute class outputs, and the ensemble combines them to produce the final classification. The model is suitable for demonstrating a tabular classification pipeline and can represent non-linear decision boundaries.</p>
+<p>Training Workflow</p>
+<p>Load the prepared dataset into a pandas DataFrame.</p>
+<p>Inspect the dataset and identify the target column.</p>
+<p>Select model features and target labels.</p>
+<p>Create training and testing subsets.</p>
+<p>Instantiate the Random Forest classifier with documented parameters.</p>
+<p>Fit the model using training data.</p>
+<p>Evaluate predictions on held-out test data.</p>
+<p>Save the trained model using a serialisation mechanism such as joblib.</p>
+<p>Load the saved model in the FastAPI application for inference.</p>
+<div class="section-heading">5.6 MODEL EVALUATION</div>
+<p>A model should not be evaluated using accuracy alone, particularly when the classes are imbalanced. The evaluation plan should include a confusion matrix, precision, recall, F1-score, and ROC-AUC where the target setup supports it. Precision measures the proportion of predicted positive cases that are truly positive. Recall measures the proportion of actual positive cases identified by the model. F1-score combines precision and recall. ROC-AUC measures ranking discrimination across thresholds.</p>
+<p>For credit risk, the meaning of the positive class must be explicitly stated. For example, if the positive class represents default or high risk, false negatives may mean risky borrowers are classified as lower risk, while false positives may mean lower-risk borrowers are flagged as high risk. The business costs of these errors are not identical.</p>
+<p>The current synopsis does not claim a particular accuracy value. Final performance numbers should be copied from the actual latest training and evaluation output, with the dataset size, split method, target definition, and date recorded.</p>
+<div class="section-heading">5.7 CLASS IMBALANCE AND DATA LEAKAGE</div>
+<p>If default cases are much less frequent than non-default cases, a model can achieve high accuracy while failing to identify a meaningful share of defaults. Class distribution should be inspected and metrics such as recall, precision, F1-score, PR-AUC, and confusion matrix should be considered. Resampling or class weighting may be explored, but must be applied only within the training process.</p>
+<p>Data leakage occurs when information unavailable at the time of prediction enters model training. Examples include using post-default fields or preprocessing the entire dataset before splitting. Leakage can produce overly optimistic results. The project should document the timing and meaning of every feature and keep the test data separate until final evaluation.</p>
+<div class="section-heading">5.8 MODEL LIMITATIONS</div>
+<p>Random Forest may be less transparent than a single decision tree or logistic regression. Its outputs depend on the dataset, feature engineering, class balance, and hyperparameters. Feature importance does not prove causality. Probability estimates may require calibration before they can be interpreted as reliable default probabilities. Performance may also degrade when the population or economic environment changes.</p>
+<div class="section-heading">5.9 BACKEND API DESIGN</div>
+<p>The backend is developed with FastAPI. It exposes HTTP endpoints that receive requests from the React frontend, validate request bodies, execute application logic, and return structured JSON responses. FastAPI uses schema validation to reject malformed inputs and provides an interactive API documentation interface during development.</p>
+<table class="content-table">
+<tr>
+<th>Project Risk</th>
+<th>Possible Impact</th>
+<th>Mitigation / Control</th>
+</tr>
+<tr>
+<td>Poor or synthetic training data</td>
+<td>Misleading model performance</td>
+<td>Document dataset origin and limitations; test on held-out data</td>
+</tr>
+<tr>
+<td>Incorrect input format</td>
+<td>API or model failure</td>
+<td>Validate types, ranges, and required fields</td>
+</tr>
+<tr>
+<td>Model file unavailable</td>
+<td>Prediction endpoint failure</td>
+<td>Check model loading and return controlled error</td>
+</tr>
+<tr>
+<td>Unauthorised access</td>
+<td>Exposure or misuse of functions</td>
+<td>Enforce backend authentication and role checks</td>
+</tr>
+<tr>
+<td>Overinterpretation of output</td>
+<td>Incorrect financial decisions</td>
+<td>Label outputs as estimates; require human review</td>
+</tr>
+<tr>
+<td>Data drift</td>
+<td>Reduced future model performance</td>
+<td>Monitor input and prediction distributions</td>
+</tr>
+</table>
+<div class="section-heading">5.10 FRONTEND DESIGN</div>
+<p>The frontend is developed using React and Vite. Components are organised into pages, layouts, context, and service modules. Axios is used to communicate with backend APIs. React Router supports page navigation and protected routes. The dashboard presents summary cards, forms, tables, and charts to make the application's outputs easier to inspect.</p>
+<div class="section-heading">5.11 AUTHENTICATION AND ACCESS CONTROL</div>
+<p>The prototype includes user authentication and token-based session handling. Passwords should be stored as hashes rather than plaintext. Protected frontend routes improve navigation and user experience, but access control must also be enforced by backend endpoints. Administrative operations must verify the user's role on the server. Tokens and secret keys must not be committed to a public repository.</p>
+<div class="section-heading">5.12 DATABASE DESIGN</div>
+<p>SQLite is used as the local database for the academic prototype. SQLAlchemy provides object-relational mapping between Python models and database tables. The application includes user records, refresh-token records associated with users, and customer-related records. The exact ER diagram should be generated from the final database schema to ensure that entity names, attributes, and relationships match the implementation.</p>
+<div class="chapter-heading">6. MODULES AND FUNCTIONAL DESCRIPTION</div>
+<div class="section-heading">6.1 AUTHENTICATION AND USER MANAGEMENT</div>
+<p>This module allows users to register and log in to the application. After successful authentication, the backend returns session tokens and the frontend uses them for protected requests. The current-user endpoint provides identity and role information. Role-based access is used to control access to administrative pages. In a secure implementation, all privileged actions must be checked by the backend.</p>
+<div class="section-heading">6.2 CREDIT RISK PREDICTION</div>
+<p>This is the core module of the project. It accepts the borrower and loan attributes required by the trained model. The backend validates the input and prepares the feature vector. The Random Forest model generates a classification result and probability information, which are returned to the frontend. The risk category shown in the interface depends on the label mapping and threshold defined by the project implementation.</p>
+<div class="section-heading">6.3 RISK PROBABILITY VISUALISATION</div>
+<p>The dashboard presents the prediction output using cards, labels, and charts. Visualisation helps users compare the predicted class and probability information. The interface should clearly identify the output as a model estimate and should avoid implying that the value is a guaranteed probability of default unless the model has been appropriately calibrated and validated.</p>
+<div class="section-heading">6.4 FINANCIAL HEALTH ANALYSIS</div>
+<p>This module summarises selected financial indicators such as monthly income, expenses, savings, average balance, and debt-related measures. Derived ratios may include debt-to-income ratio and savings ratio when the required inputs are available. These indicators provide context for the submitted profile but should not be treated as a complete financial assessment.</p>
+<div class="section-heading">6.5 EXPLAINABLE AI</div>
+<p>The explainability module aims to make model behaviour easier to inspect. It can present the input factors or feature-importance information associated with the model. Explanations should be framed as associations within the model, not causal statements. If a formal method such as SHAP or LIME is added, its implementation and validation must be described accurately.</p>
+<div class="section-heading">6.6 WHAT-IF SIMULATION</div>
+<p>The what-if module allows the user to modify selected input values and request a new model prediction. The original and simulated outputs can then be compared. This helps demonstrate model sensitivity. It does not guarantee that changing a financial variable in real life will produce the same result, because the model only evaluates the provided inputs.</p>
+<div class="section-heading">6.7 COUNTERFACTUAL SUGGESTIONS</div>
+<p>Counterfactual suggestions identify changes to selected model inputs that may result in a different predicted class. Such suggestions must be interpreted cautiously. Some attributes are not directly controllable, and the model may not capture the full economic context. Suggestions should be presented as hypothetical model-based scenarios, not as guaranteed ways to obtain credit.</p>
+<div class="section-heading">6.8 PORTFOLIO ANALYTICS</div>
+<p>The portfolio module aggregates information across available customer records. It may display counts, category distributions, or risk summaries depending on the data stored. The output is a prototype summary and should not be described as a comprehensive portfolio risk measurement without validated exposure, loss, and default data.</p>
+<div class="section-heading">6.9 FRAUD-RISK SIGNALS</div>
+<p>The fraud-risk module highlights selected input patterns or indicators that may warrant additional review. Fraud detection is a distinct problem from credit-risk prediction and normally requires appropriate fraud labels, event histories, and validation. The current module should therefore be described as a signal or screening aid rather than a definitive fraud detector.</p>
+<div class="section-heading">6.10 MODEL MONITORING</div>
+<p>Model monitoring is important because data distributions and borrower behaviour can change over time. A model that performed adequately on historical data may become less reliable when economic conditions, product mix, or customer populations change. A monitoring module can provide basic status information and can be extended to track input drift, prediction distributions, missing values, and performance once outcome labels become available.</p>
+<div class="section-heading">6.11 MODULE INTERACTION SUMMARY</div>
+<table class="content-table">
+<tr>
+<th>Layer</th>
+<th>Main Components</th>
+<th>Responsibilities</th>
+</tr>
+<tr>
+<td>Presentation</td>
+<td>React, pages, components, Axios</td>
+<td>Forms, navigation, charts, result display</td>
+</tr>
+<tr>
+<td>API / Application</td>
+<td>FastAPI routes, authentication, services</td>
+<td>Request validation, business logic, response handling</td>
+</tr>
+<tr>
+<td>Machine Learning</td>
+<td>Preprocessing logic, Random Forest model</td>
+<td>Feature preparation and prediction</td>
+</tr>
+<tr>
+<td>Persistence</td>
+<td>SQLite, SQLAlchemy models</td>
+<td>User, token, and customer-related records</td>
+</tr>
+<tr>
+<td>Development</td>
+<td>VS Code, Git, GitHub</td>
+<td>Source control and project maintenance</td>
+</tr>
+</table>
+<div class="chapter-heading">7. DATA FLOW, DATABASE AND UML DESIGN</div>
+<div class="section-heading">7.1 CONTEXT-LEVEL DATA FLOW</div>
+<p>At the context level, the user interacts with the BankRisk AI application by submitting credentials and borrower information and receiving dashboard outputs. The application communicates with the database to retrieve or store authorised records and with the model component to obtain predictions.</p>
+<p><strong>Suggested context diagram:</strong> User → BankRisk AI System → Prediction and Analytical Results. The system also exchanges data with the SQLite store and the trained ML model.</p>
+<div class="section-heading">7.2 LEVEL-1 DATA FLOW DESCRIPTION</div>
+<p><strong>Process 1 – Authentication:</strong> validates login details and establishes an authenticated session.</p>
+<p><strong>Process 2 – Data Entry:</strong> receives customer and loan attributes from the frontend.</p>
+<p><strong>Process 3 – Validation:</strong> checks required fields, formats, and acceptable values.</p>
+<p><strong>Process 4 – Prediction:</strong> prepares features and invokes the Random Forest model.</p>
+<p><strong>Process 5 – Analysis:</strong> prepares financial-health, explanation, simulation, or portfolio information as requested.</p>
+<p><strong>Process 6 – Response:</strong> formats the result and returns it to the frontend.</p>
+<p><strong>Data Store – SQLite:</strong> stores application records and related user/customer information.</p>
+<div class="section-heading">7.3 DATABASE ENTITIES</div>
+<table class="content-table">
+<tr>
+<th>API Area</th>
+<th>Purpose / Example Function</th>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>Register, login, current-user profile, refresh and logout</td>
+</tr>
+<tr>
+<td>Customers</td>
+<td>Create, read, update, delete, list and filter customer records</td>
+</tr>
+<tr>
+<td>Prediction</td>
+<td>Receive borrower features and return model prediction</td>
+</tr>
+<tr>
+<td>Financial Health</td>
+<td>Calculate or return financial indicator summaries</td>
+</tr>
+<tr>
+<td>Explainability</td>
+<td>Return explanation-related information for a prediction</td>
+</tr>
+<tr>
+<td>What-if</td>
+<td>Evaluate altered input values</td>
+</tr>
+<tr>
+<td>Counterfactual</td>
+<td>Suggest candidate input changes</td>
+</tr>
+<tr>
+<td>Portfolio</td>
+<td>Return aggregated portfolio metrics</td>
+</tr>
+<tr>
+<td>Fraud Signals</td>
+<td>Return selected risk indicators</td>
+</tr>
+<tr>
+<td>Model Monitoring</td>
+<td>Return basic model status or monitoring summaries</td>
+</tr>
+</table>
+<p>The entity list above reflects the known application model structure at a conceptual level. The final report must not show a Prediction table unless one actually exists in the database. Likewise, customer attributes should be copied from the actual model definition.</p>
+<div class="section-heading">7.4 RELATIONSHIPS</div>
+<p>A user may have multiple refresh-token records over time; each refresh-token record is associated with one user through a user identifier. Customer records are managed by the application. Any relationship between users and customers, or customers and prediction history, should be included in the ER diagram only if it exists in the implemented schema.</p>
+<div class="section-heading">7.5 USE CASE MODEL</div>
+<p><strong>Primary actor:</strong> Authenticated User. Secondary actor: Administrator (role-based). User use cases include login, view dashboard, view customers, request prediction, inspect financial health, view explanation, run what-if analysis, view counterfactual suggestions, review portfolio analytics, inspect fraud signals, and view model monitoring. Administrator use cases may include access to protected administrative views, subject to backend authorisation.</p>
+<div class="section-heading">7.6 SEQUENCE MODEL</div>
+<p>For a prediction request, the sequence is: User → React UI → Axios/API Client → FastAPI Prediction Route → Input Validation/Feature Preparation → Random Forest Model → FastAPI Response → React UI → User. Authentication is checked before protected operations. If validation fails or the model is unavailable, the backend should return a controlled error response.</p>
+<div class="chapter-heading">8. IMPLEMENTATION DETAILS</div>
+<div class="section-heading">8.1 DEVELOPMENT ENVIRONMENT</div>
+<p>The project is developed in a local Windows environment using Visual Studio Code. Python is used for the backend and model workflow, while JavaScript and React are used for the frontend. The backend is served locally using Uvicorn. The frontend is developed and served through Vite during development.</p>
+<div class="section-heading">8.2 BACKEND STRUCTURE</div>
+<p>The backend is organised around the FastAPI application, route modules, database configuration, ORM models, and machine-learning resources. Route modules separate authentication, customer operations, prediction, and analytical functionality. SQLAlchemy models define application entities, while database configuration manages the SQLite connection.</p>
+<div class="section-heading">8.3 FRONTEND STRUCTURE</div>
+<p>The frontend is organised into pages, reusable components, layouts, context, and API service functions. The authentication context manages the current user and tokens. Protected route components control access to authenticated sections. The dashboard layout provides common navigation and page structure.</p>
+<div class="section-heading">8.4 MODEL INTEGRATION</div>
+<p>The model is trained separately from live API requests and saved as a model artefact. The FastAPI application loads the saved artefact and uses it to perform inference. The feature order, data types, missing-value handling, and encoding used at inference must be consistent with the training pipeline. A mismatch between training and prediction features can cause incorrect results or runtime errors.</p>
+<div class="section-heading">8.5 API REQUEST AND RESPONSE</div>
+<p>The frontend sends structured JSON to the relevant API endpoint. The backend validates the request, processes the input, and returns a JSON response. The frontend checks the response and displays the relevant information. Error cases such as missing fields, invalid values, expired tokens, and unavailable model files should be handled without exposing internal secrets or stack traces.</p>
+<div class="section-heading">8.6 VERSION CONTROL AND REPRODUCIBILITY</div>
+<p>Git and GitHub are used for source-code version control. Environment files, local database files, virtual environments, dependency folders, and other sensitive or generated files should be excluded from a public repository. A safe environment example file may document required variable names with placeholder values. A requirements file and README should describe setup steps so that another student can reproduce the project environment.</p>
+<div class="chapter-heading">9. TESTING AND EVALUATION PLAN</div>
+<p>Testing verifies that individual components and the complete application behave as expected. The project testing plan includes functional tests, API tests, model checks, integration tests, usability checks, and basic security checks. Test results should be recorded from the final implementation before submission.</p>
+<div class="section-heading">9.1 FUNCTIONAL TEST CASES</div>
+<table class="content-table">
+<tr>
+<th>Module</th>
+<th>Input</th>
+<th>Output</th>
+</tr>
+<tr>
+<td>Authentication</td>
+<td>Credentials</td>
+<td>Authenticated session and user role</td>
+</tr>
+<tr>
+<td>Prediction</td>
+<td>Borrower/loan attributes</td>
+<td>Risk class and probability information</td>
+</tr>
+<tr>
+<td>Financial Health</td>
+<td>Income, expenses, debt-related values</td>
+<td>Financial indicator summary</td>
+</tr>
+<tr>
+<td>Explainability</td>
+<td>Prediction and model-related information</td>
+<td>Explanation-oriented view</td>
+</tr>
+<tr>
+<td>What-if</td>
+<td>Modified input values</td>
+<td>Simulated prediction</td>
+</tr>
+<tr>
+<td>Counterfactual</td>
+<td>Current profile and target class</td>
+<td>Candidate input changes</td>
+</tr>
+<tr>
+<td>Portfolio</td>
+<td>Stored customer records</td>
+<td>Aggregate metrics</td>
+</tr>
+<tr>
+<td>Fraud Signals</td>
+<td>Selected customer indicators</td>
+<td>Flags for further review</td>
+</tr>
+<tr>
+<td>Monitoring</td>
+<td>Model/application observations</td>
+<td>Basic monitoring summary</td>
+</tr>
+</table>
+<div class="section-heading">9.2 MODEL EVALUATION PLAN</div>
+<p>The model should be evaluated on a held-out test set that was not used to fit the model or preprocessing steps. The report should include the number of records, target-class definition, train/test split, confusion matrix, accuracy, precision, recall, F1-score, and ROC-AUC or PR-AUC where appropriate. If probability outputs are shown as risk probabilities, calibration should also be examined.</p>
+<div class="section-heading">9.3 INTEGRATION TESTING</div>
+<p>Integration testing checks the complete path from React input to FastAPI validation, model inference, and response visualisation. It should verify API base URL configuration, authentication headers, token expiry handling, JSON field names, and error handling.</p>
+<div class="section-heading">9.4 SECURITY TESTING</div>
+<p>Confirm that passwords are hashed and not stored as plaintext.</p>
+<p>Confirm protected backend endpoints reject missing or invalid tokens.</p>
+<p>Confirm role checks are performed on the backend for privileged operations.</p>
+<p>Ensure .env files, secrets, and local database files are excluded from public version control.</p>
+<p>Avoid returning stack traces, secret values, or sensitive user data in API responses.</p>
+<div class="section-heading">9.5 TESTING LIMITATION</div>
+<p>A successful demonstration on a small synthetic dataset does not prove suitability for real lending. Additional validation using representative, authorised, independently reviewed data is necessary before any real-world use.</p>
+<div class="chapter-heading">10. EXPECTED RESULTS, LIMITATIONS AND FUTURE SCOPE</div>
+<div class="section-heading">10.1 EXPECTED RESULTS</div>
+<p>The project is expected to provide a working web application in which a user can authenticate, navigate the dashboard, enter borrower-related attributes, and request a credit-risk prediction from the integrated Random Forest model. The frontend is expected to display a risk category and probability-related information returned by the backend.</p>
+<p>Supporting screens are expected to demonstrate financial health indicators, explainability-oriented information, what-if simulation, counterfactual suggestions, portfolio summaries, fraud-risk indicators, and model-monitoring information. The precise outputs depend on the modules enabled in the final version and the available data.</p>
+<div class="section-heading">10.2 PROJECT DELIVERABLES</div>
+<p>React-based frontend application.</p>
+<p>FastAPI backend with documented REST endpoints.</p>
+<p>SQLite database and SQLAlchemy models.</p>
+<p>Trained Random Forest model artefact and training workflow.</p>
+<p>Integrated credit-risk prediction flow.</p>
+<p>Supporting analytical dashboard modules.</p>
+<p>Project synopsis, diagrams, test evidence, and demonstration.</p>
+<div class="section-heading">10.3 LIMITATIONS</div>
+<p>The prototype uses a limited academic dataset and may include synthetic data.</p>
+<p>Model outputs have not been independently validated for real banking use.</p>
+<p>Probability estimates may require calibration before being interpreted as actual default probabilities.</p>
+<p>Feature importance or explanation outputs do not establish causal relationships.</p>
+<p>Fairness and bias cannot be ruled out without representative data and dedicated evaluation.</p>
+<p>Fraud-risk signals are not definitive fraud decisions.</p>
+<p>Local SQLite storage is suitable for a prototype but may not meet production availability, concurrency, backup, and governance requirements.</p>
+<p>The application is not integrated with credit bureaus or live banking systems.</p>
+<div class="section-heading">10.4 FUTURE SCOPE</div>
+<p>Evaluate the model on larger, authorised, representative credit datasets.</p>
+<p>Compare Random Forest with logistic regression, gradient boosting, and other suitable algorithms.</p>
+<p>Perform calibration, threshold analysis, fairness testing, and out-of-time validation.</p>
+<p>Add robust explanation methods and validate their stability.</p>
+<p>Add audit logging, stronger secret management, rate limiting, and security testing.</p>
+<p>Migrate from local SQLite to a managed relational database when deployment requirements justify it.</p>
+<p>Add automated data-quality checks and model-drift monitoring.</p>
+<p>Develop a documented human-review workflow and clear model-use policy.</p>
+<p>Deploy frontend and backend using secure hosting with environment-specific configuration.</p>
+<div class="chapter-heading">11. SWOT ANALYSIS</div>
+<table class="content-table">
+<tr>
+<th>Entity</th>
+<th>Purpose</th>
+<th>Example Attributes (verify against code)</th>
+</tr>
+<tr>
+<td>User</td>
+<td>Application account</td>
+<td>id, name, email, hashed_password, role, is_active, created_at</td>
+</tr>
+<tr>
+<td>RefreshToken</td>
+<td>Session refresh-token record</td>
+<td>id, user_id, token_hash, expires_at, revoked_at, created_at</td>
+</tr>
+<tr>
+<td>Customer</td>
+<td>Borrower/customer record</td>
+<td>id and project-specific borrower fields</td>
+</tr>
+<tr>
+<td>Prediction / Result</td>
+<td>Prediction history if persisted</td>
+<td>Only include if implemented in database</td>
+</tr>
+</table>
+<table class="content-table">
+<tr>
+<th>Test ID</th>
+<th>Test Scenario</th>
+<th>Expected Result</th>
+</tr>
+<tr>
+<td>TC-01</td>
+<td>Register with valid details</td>
+<td>Account is created or success response returned</td>
+</tr>
+<tr>
+<td>TC-02</td>
+<td>Login with valid credentials</td>
+<td>Authenticated response is returned</td>
+</tr>
+<tr>
+<td>TC-03</td>
+<td>Login with invalid credentials</td>
+<td>Access is denied with controlled error</td>
+</tr>
+<tr>
+<td>TC-04</td>
+<td>Access protected route without token</td>
+<td>Request is rejected</td>
+</tr>
+<tr>
+<td>TC-05</td>
+<td>Submit valid prediction input</td>
+<td>Prediction response is returned</td>
+</tr>
+<tr>
+<td>TC-06</td>
+<td>Submit missing or invalid feature</td>
+<td>Validation error is returned</td>
+</tr>
+<tr>
+<td>TC-07</td>
+<td>Request customer list</td>
+<td>Authorised records are returned</td>
+</tr>
+<tr>
+<td>TC-08</td>
+<td>Request what-if scenario</td>
+<td>Simulation output is returned if module is enabled</td>
+</tr>
+<tr>
+<td>TC-09</td>
+<td>Access admin route as non-admin</td>
+<td>Access is denied</td>
+</tr>
+<tr>
+<td>TC-10</td>
+<td>Access admin route as admin</td>
+<td>Authorised page or response is available</td>
+</tr>
+</table>
+<div class="chapter-heading">12. CONCLUSION</div>
+<p>BankRisk AI demonstrates the design of an AI-powered credit-risk decision support prototype by integrating a Random Forest classification model with a React frontend, FastAPI backend, and SQLite database. The project addresses the need to bring borrower input, model inference, and supporting analytical views into one application workflow.</p>
+<p>The project includes a core prediction workflow and supporting modules for financial health analysis, explainability-oriented information, what-if simulation, counterfactual suggestions, portfolio analytics, fraud-risk indicators, and model monitoring. It also demonstrates software engineering concepts such as REST API design, authentication, database modelling, frontend routing, and modular development.</p>
+<p>The project should be understood as an academic prototype rather than a production banking solution. Its reliability depends on dataset quality, correct feature processing, rigorous model evaluation, fairness assessment, security controls, and ongoing monitoring. Future work can improve the model and system through representative data, calibration, explainability validation, stronger governance, and secure deployment.</p>
+<p>Overall, the project provides a practical demonstration of how machine learning can be integrated into a decision-support application while recognising the importance of transparency, human oversight, and responsible use in financial domains.</p>
+<div class="chapter-heading">13. BIBLIOGRAPHY</div>
+<div class="section-heading">1. Ayari, H., Guetari, R., & Kraïem, N. (2025/2026). Machine learning powered financial credit scoring: A systematic literature review. Artificial Intelligence Review. https://doi.org/10.1007/s10462-025-11416-2</div>
+<div class="section-heading">2. Bussmann, N., Giudici, P., Marinelli, D., & Papenbrock, J. (2021). Explainable Machine Learning in Credit Risk Management. Computational Economics, 57, 203–216. https://doi.org/10.1007/s10614-020-10042-0</div>
+<div class="section-heading">3. Hashimoto, R., Miura, K., & Yoshizaki, Y. (2023). Application of Machine Learning to a Credit Rating Classification Model: Techniques for Improving the Explainability of Machine Learning. Bank of Japan Working Paper. https://www.boj.or.jp/en/research/wps_rev/wps_2023/wp23e06.htm</div>
+<div class="section-heading">4. Aboulmaouda, R., Slimani, K., & Chaoui, N. E. H. (2026). Credit Risk Scoring in the Age of AI: A Systematic Comparison of Traditional, ML, and DL Models Based on Accuracy, Stability, and Interpretability. Journal of Risk and Financial Management. https://doi.org/10.3390/jrfm19070526</div>
+<div class="section-heading">5. Bahlool, R., Hewahi, N., & Elmedany, W. (2026). Performance, Fairness, and Explainability in AI-Based Credit Scoring: A Systematic Literature Review. Journal of Risk and Financial Management. https://doi.org/10.3390/jrfm19020104</div>
+<div class="section-heading">6. Breeden, J. L. (2020). A Survey of Machine Learning in Credit Risk. Federal Reserve Bank of Philadelphia conference paper.</div>
+<div class="section-heading">7. scikit-learn Developers. RandomForestClassifier documentation. https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html</div>
+<div class="section-heading">8. FastAPI. Official documentation. https://fastapi.tiangolo.com/</div>
+<div class="section-heading">9. React. Official documentation. https://react.dev/</div>
+<div class="section-heading">10. SQLAlchemy. Official documentation. https://docs.sqlalchemy.org/</div>
+<div class="section-heading">11. SQLite. Official documentation. https://www.sqlite.org/docs.html</div>
+<div class="section-heading">12. pandas. Official documentation. https://pandas.pydata.org/docs/</div>
+<div class="section-heading">13. NumPy. Official documentation. https://numpy.org/doc/</div>
+<div class="chapter-heading">APPENDIX A – ITEMS TO VERIFY BEFORE FINAL SUBMISSION</div>
+<p>Confirm the exact official degree and department wording required by SRGI/RGPV.</p>
+<p>Insert the official college logo and the guide name and designation (Ms. Swati Thakur, Assistant Professor).</p>
+<p>Confirm the academic session and semester.</p>
+<p>Update the table of contents page numbers after final formatting.</p>
+<p>Verify the included diagrams against the final source code and actual database schema.</p>
+<p>Insert actual model evaluation metrics from the final training run; do not invent accuracy values.</p>
+<p>Confirm that each described module is implemented and working in the submitted build.</p>
+<p>Check the final report against the department's plagiarism, formatting, and submission rules.</p>
+<div class="chapter-heading">14. SOFTWARE ENGINEERING MODEL</div>
+<p>The project follows an Iterative and Incremental Development Model. The application is developed in manageable functional increments; each increment is implemented, integrated, tested and refined before the next group of features is added. This is suitable for the academic prototype because authentication, customer management, machine-learning prediction, supporting analytics and dashboard integration can be developed progressively.</p>
+<p><strong>Iteration 1:</strong> Requirement analysis, scope definition and system design.</p>
+<p><strong>Iteration 2:</strong> FastAPI foundation, database configuration, authentication and customer management.</p>
+<p><strong>Iteration 3:</strong> Synthetic dataset preparation, feature processing and Random Forest model training.</p>
+<p><strong>Iteration 4:</strong> Explainability, what-if simulation and counterfactual suggestion workflows.</p>
+<p><strong>Iteration 5:</strong> Portfolio analytics, monitoring indicators and fraud-risk signal presentation.</p>
+<p><strong>Iteration 6:</strong> React integration, functional testing, documentation and deployment preparation.</p>
+<p>This describes the development model used for organising the work; it does not claim a formally audited Scrum process.</p>
+<div class="chapter-heading">15. MACHINE LEARNING MODEL</div>
+<p>The prototype uses a Random Forest Classifier from Scikit-learn. Random Forest is an ensemble learning algorithm that combines the outputs of multiple decision trees. In classification, the trees contribute votes toward a class; the estimator can also return class-probability estimates when configured and trained accordingly. The model is used to demonstrate a preliminary credit-risk classification workflow.</p>
+<p>Previously shared implementation details indicate a synthetic dataset of approximately 1,000 records, with 800 records used for training and 200 for testing. These are development dataset details and must not be interpreted as validation on real borrowers. The final evaluation should report a confusion matrix, accuracy, precision, recall, F1-score and ROC-AUC where appropriate. No metric is invented in this synopsis because verified evaluation output has not been supplied.</p>
+<div class="chapter-heading">16. DEPLOYMENT ARCHITECTURE AND PLAN</div>
+<p>The project has been described as running locally during development. Cloud hosting is a proposed deployment plan, not a claim that a public production deployment is already complete.</p>
+<table class="content-table">
+<tr>
+<th>Strengths</th>
+<th>Weaknesses</th>
+</tr>
+<tr>
+<td>Integrates machine learning with a full-stack web dashboard.</td>
+<td>Academic prototype with limited/synthetic training data.</td>
+</tr>
+<tr>
+<td>Modular design separates frontend, backend, database and model.</td>
+<td>Model interpretability and calibration require further validation.</td>
+</tr>
+<tr>
+<td>Includes prediction and supporting analysis modules.</td>
+<td>Not connected to live bank or credit-bureau data.</td>
+</tr>
+</table>
+<p><strong>Deployment sequence:</strong> migrate the database from SQLite to managed PostgreSQL; configure secrets, CORS and database connectivity; deploy and test the FastAPI backend; deploy the frontend with the correct API URL; verify login, customer management, prediction and analytics; then enable HTTPS, backups, logs and monitoring. The selected provider and plan must be confirmed before deployment.</p>
+<div class="chapter-heading">17. DATA MANAGEMENT, SECURITY AND PRIVACY</div>
+<p><strong>Authentication data:</strong> store password hashes, never plain-text passwords. Protect refresh tokens, enforce expiry/rotation and revoke sessions on logout.</p>
+<p><strong>Customer records:</strong> validate data at the API boundary, use database constraints and restrict access to authenticated users with appropriate roles.</p>
+<p><strong>Prediction records:</strong> where persistence is implemented, retain model version, timestamp, feature version and prediction output for traceability.</p>
+<p><strong>Database:</strong> SQLite is suitable for local development and a small single-instance prototype. PostgreSQL is recommended for concurrent cloud use, migrations, indexing and connection pooling.</p>
+<p><strong>Backup and retention:</strong> configure encrypted backups, define retention periods and periodically test restoration.</p>
+<p><strong>Security:</strong> use HTTPS, environment variables for secrets, least-privilege database credentials, input validation, rate limiting, audit logs and dependency updates.</p>
+<p><strong>Privacy:</strong> use synthetic or anonymised demonstration data. Never commit real customer financial information, passwords, tokens or environment files to a public repository.</p>
+<div class="chapter-heading">18. SCALABILITY AND USER CAPACITY</div>
+<p>The prototype has not been load-tested; therefore, a verified maximum number of simultaneous users cannot be claimed. A workload of 20–50 concurrent active users may be selected as an initial pilot load-test target only. It is not a guaranteed capacity figure. Actual capacity depends on hosting CPU/RAM, database tier, connection limits, model memory, inference time, request size and traffic pattern.</p>
+<p>Measure p95 API response time, throughput, error rate, CPU/RAM usage, database connections and prediction latency.</p>
+<p>Use database indexes and connection pooling after migrating to PostgreSQL.</p>
+<p>Add API workers only after measuring memory consumption and database connection limits; each worker may load a separate model copy.</p>
+<p>Move expensive batch portfolio calculations to background jobs if they affect interactive requests.</p>
+<p>Consider multiple API replicas behind a load balancer only after using a shared database and validating authentication/session behaviour.</p>
+<p>Any production-scale capacity claim requires repeatable load tests on the selected deployment environment.</p>
+<div class="chapter-heading">19. SYSTEM DESIGN DIAGRAMS</div>
+<p>The following diagrams represent the logical design based on the implementation details shared for this project. The ER model is conceptual because the complete SQLAlchemy model definitions were not inspected.</p>
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image1.png" alt="Figure 1. DFD Level 0 — Context Diagram">
+                        <div class="fig-caption">Figure 1. DFD Level 0 — Context Diagram</div>
+                    </div>
+                    
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image2.png" alt="Figure 2. DFD Level 1 — Major Processes">
+                        <div class="fig-caption">Figure 2. DFD Level 1 — Major Processes</div>
+                    </div>
+                    
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image3.png" alt="Figure 3. ER Diagram — Conceptual Data Model">
+                        <div class="fig-caption">Figure 3. ER Diagram — Conceptual Data Model</div>
+                    </div>
+                    
+<div class="fig-note">Note: Conceptual model only. Verify entity names, fields and relationships against the actual SQLAlchemy models before submission.</div>
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image4.png" alt="Figure 4. Use Case Diagram">
+                        <div class="fig-caption">Figure 4. Use Case Diagram</div>
+                    </div>
+                    
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image5.png" alt="Figure 5. System Architecture Diagram">
+                        <div class="fig-caption">Figure 5. System Architecture Diagram</div>
+                    </div>
+                    
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image6.png" alt="Figure 6. Sequence Diagram — Credit Risk Prediction">
+                        <div class="fig-caption">Figure 6. Sequence Diagram — Credit Risk Prediction</div>
+                    </div>
+                    
+
+                    <div class="fig-container">
+                        <img class="fig-img" src="file:///C:/Users/Saurabh Sen/Desktop/Banking_credit_risk/extracted_diagrams/image7.png" alt="Figure 7. Activity Diagram — Prediction Workflow">
+                        <div class="fig-caption">Figure 7. Activity Diagram — Prediction Workflow</div>
+                    </div>
+                    
+<div class="chapter-heading">20. DEPLOYMENT AND TECHNICAL STATUS SUMMARY</div>
+<table class="content-table">
+<tr>
+<th>Opportunities</th>
+<th>Threats</th>
+</tr>
+<tr>
+<td>Can be expanded with real authorised datasets and stronger model evaluation.</td>
+<td>Biased or incomplete data may create unfair or unreliable outputs.</td>
+</tr>
+<tr>
+<td>Can incorporate robust XAI, monitoring, and secure cloud deployment.</td>
+<td>Privacy, cybersecurity, legal and regulatory requirements.</td>
+</tr>
+<tr>
+<td>Can be used as a foundation for further academic research.</td>
+<td>Economic changes and data drift can reduce model performance.</td>
+</tr>
+</table></body></html>

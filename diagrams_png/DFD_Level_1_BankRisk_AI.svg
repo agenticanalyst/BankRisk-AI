@@ -1,0 +1,448 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 2100 1485">
+  <defs>
+    <style>
+      .font-sans { font-family: "Segoe UI", "Calibri", Arial, Helvetica, sans-serif; }
+      .title { font-size: 28px; font-weight: 700; fill: #122643; letter-spacing: 0.4px; }
+      .subtitle { font-size: 16px; font-weight: 600; fill: #0F766E; letter-spacing: 0.3px; }
+      .meta { font-size: 13px; font-weight: 500; fill: #475569; }
+      .entity-title { font-size: 17px; font-weight: 700; fill: #FFFFFF; }
+      .entity-sub { font-size: 13px; font-weight: 500; fill: #334155; }
+      .proc-num { font-size: 15.5px; font-weight: 700; fill: #FFFFFF; }
+      .proc-title { font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .proc-item { font-size: 13px; font-weight: 500; fill: #334155; }
+      .ds-id { font-size: 16px; font-weight: 700; fill: #FFFFFF; }
+      .ds-title { font-size: 15px; font-weight: 700; fill: #122643; }
+      .ds-sub { font-size: 12.5px; font-weight: 500; fill: #475569; }
+      .flow-label { font-size: 13px; font-weight: 600; fill: #122643; }
+      .legend-hdr { font-size: 15px; font-weight: 700; fill: #122643; letter-spacing: 0.4px; }
+      .legend-txt { font-size: 13px; font-weight: 500; fill: #334155; }
+      .legend-bold { font-size: 13px; font-weight: 700; fill: #122643; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5"
+            markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9.5 5 L 0 8.8 z" fill="#1E293B"/>
+    </marker>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <!-- Page Background & Outer Frame -->
+  <rect x="0" y="0" width="2100" height="1485" fill="#FFFFFF"/>
+  <rect x="24" y="20" width="2052" height="1445" rx="6" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- Title Banner -->
+  <rect x="24" y="20" width="2052" height="92" rx="6" fill="#F8FAFC"/>
+  <rect x="24" y="108" width="2052" height="4" fill="#1B365D"/>
+  <text x="52" y="58" class="font-sans title">BANKRISK AI &#8211; Banking Credit Risk Intelligence &amp; Decision Support System</text>
+  <text x="52" y="88" class="font-sans subtitle">DATA FLOW DIAGRAM (DFD) &#8211; LEVEL 1 : INTEGRATED SYSTEM ARCHITECTURE &amp; DATA FLOW</text>
+  <text x="2048" y="58" text-anchor="end" class="font-sans meta">Standard: Gane-Sarson / Yourdon-DeMarco DFD</text>
+  <text x="2048" y="86" text-anchor="end" class="font-sans meta">Layout: A3 Landscape (Single-Page Integrated View)</text>
+
+  <!-- External Entity: Analyst / Authenticated User -->
+  <g filter="url(#shadow)">
+    <rect x="65" y="185" width="280" height="115" rx="3" fill="#E6F4F1" stroke="#0D5C56" stroke-width="2.2"/>
+    <rect x="65" y="185" width="280" height="40" rx="3" fill="#0F766E"/>
+    <rect x="65" y="217" width="280" height="8" fill="#0F766E"/>
+    <text x="205.0" y="211" text-anchor="middle" class="font-sans entity-title">Analyst / Authenticated User</text>
+    <text x="205.0" y="257" text-anchor="middle" class="font-sans entity-sub">Credit Risk Analyst</text>
+    <text x="205.0" y="279" text-anchor="middle" class="font-sans meta">[External Entity]</text>
+  </g>
+
+  <!-- External Entity: Banking Dataset -->
+  <g filter="url(#shadow)">
+    <rect x="65" y="690" width="280" height="105" rx="3" fill="#E6F4F1" stroke="#0D5C56" stroke-width="2.2"/>
+    <rect x="65" y="690" width="280" height="40" rx="3" fill="#0F766E"/>
+    <rect x="65" y="722" width="280" height="8" fill="#0F766E"/>
+    <text x="205.0" y="716" text-anchor="middle" class="font-sans entity-title">Banking Dataset</text>
+    <text x="205.0" y="762" text-anchor="middle" class="font-sans entity-sub">Raw Banking Data Source</text>
+    <text x="205.0" y="784" text-anchor="middle" class="font-sans meta">[External Entity]</text>
+  </g>
+
+  <!-- External Entity: Administrator -->
+  <g filter="url(#shadow)">
+    <rect x="1745" y="185" width="290" height="115" rx="3" fill="#E6F4F1" stroke="#0D5C56" stroke-width="2.2"/>
+    <rect x="1745" y="185" width="290" height="40" rx="3" fill="#0F766E"/>
+    <rect x="1745" y="217" width="290" height="8" fill="#0F766E"/>
+    <text x="1890.0" y="211" text-anchor="middle" class="font-sans entity-title">Administrator</text>
+    <text x="1890.0" y="257" text-anchor="middle" class="font-sans entity-sub">System &amp; Report Admin</text>
+    <text x="1890.0" y="279" text-anchor="middle" class="font-sans meta">[External Entity]</text>
+  </g>
+
+  <!-- Process 1.0: User Authentication -->
+  <g filter="url(#shadow)">
+    <rect x="485" y="160" width="320" height="160" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 485 172 Q 485 160 497 160 L 793 160 Q 805 160 805 172 L 805 200 L 485 200 Z" fill="#1B365D"/>
+    <line x1="541" y1="160" x2="541" y2="200" stroke="#476B99" stroke-width="1.5"/>
+    <text x="513" y="186" text-anchor="middle" class="font-sans proc-num">1.0</text>
+    <text x="553" y="186" class="font-sans proc-title">User Authentication</text>
+    <text x="501" y="226" class="font-sans proc-item">&#8226; Receive login credentials</text>
+    <text x="501" y="250" class="font-sans proc-item">&#8226; Validate credentials</text>
+    <text x="501" y="274" class="font-sans proc-item">&#8226; Verify user roles</text>
+    <text x="501" y="298" class="font-sans proc-item">&#8226; Return authentication status</text>
+  </g>
+
+  <!-- Process 2.0: Customer Management -->
+  <g filter="url(#shadow)">
+    <rect x="485" y="405" width="320" height="160" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 485 417 Q 485 405 497 405 L 793 405 Q 805 405 805 417 L 805 445 L 485 445 Z" fill="#1B365D"/>
+    <line x1="541" y1="405" x2="541" y2="445" stroke="#476B99" stroke-width="1.5"/>
+    <text x="513" y="431" text-anchor="middle" class="font-sans proc-num">2.0</text>
+    <text x="553" y="431" class="font-sans proc-title">Customer Management</text>
+    <text x="501" y="471" class="font-sans proc-item">&#8226; Receive customer information</text>
+    <text x="501" y="495" class="font-sans proc-item">&#8226; Manage customer records</text>
+    <text x="501" y="519" class="font-sans proc-item">&#8226; Read and update loan info</text>
+    <text x="501" y="543" class="font-sans proc-item">&#8226; Return customer records</text>
+  </g>
+
+  <!-- Process 3.0: Data Ingestion &amp; Processing -->
+  <g filter="url(#shadow)">
+    <rect x="465" y="655" width="340" height="170" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 465 667 Q 465 655 477 655 L 793 655 Q 805 655 805 667 L 805 695 L 465 695 Z" fill="#1B365D"/>
+    <line x1="521" y1="655" x2="521" y2="695" stroke="#476B99" stroke-width="1.5"/>
+    <text x="493" y="681" text-anchor="middle" class="font-sans proc-num">3.0</text>
+    <text x="533" y="681" class="font-sans proc-title">Data Ingestion &amp; Processing</text>
+    <text x="481" y="721" class="font-sans proc-item">&#8226; Receive banking dataset</text>
+    <text x="481" y="745" class="font-sans proc-item">&#8226; Ingest via Apache Spark / PySpark</text>
+    <text x="481" y="769" class="font-sans proc-item">&#8226; Clean and transform banking data</text>
+    <text x="481" y="793" class="font-sans proc-item">&#8226; Generate processed dataset</text>
+  </g>
+
+  <!-- Process 4.0: Feature Engineering &amp; Validation -->
+  <g filter="url(#shadow)">
+    <rect x="895" y="655" width="340" height="170" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 895 667 Q 895 655 907 655 L 1223 655 Q 1235 655 1235 667 L 1235 695 L 895 695 Z" fill="#1B365D"/>
+    <line x1="951" y1="655" x2="951" y2="695" stroke="#476B99" stroke-width="1.5"/>
+    <text x="923" y="681" text-anchor="middle" class="font-sans proc-num">4.0</text>
+    <text x="963" y="681" class="font-sans proc-title">Feature Engineering &amp; Validation</text>
+    <text x="911" y="721" class="font-sans proc-item">&#8226; Validate borrower &amp; loan attributes</text>
+    <text x="911" y="745" class="font-sans proc-item">&#8226; Calculate debt-to-income ratio</text>
+    <text x="911" y="769" class="font-sans proc-item">&#8226; Calculate loan-to-income ratio</text>
+    <text x="911" y="793" class="font-sans proc-item">&#8226; Prepare model input features</text>
+  </g>
+
+  <!-- Process 5.0: Credit Risk Prediction -->
+  <g filter="url(#shadow)">
+    <rect x="1325" y="655" width="320" height="170" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 1325 667 Q 1325 655 1337 655 L 1633 655 Q 1645 655 1645 667 L 1645 695 L 1325 695 Z" fill="#1B365D"/>
+    <line x1="1381" y1="655" x2="1381" y2="695" stroke="#476B99" stroke-width="1.5"/>
+    <text x="1353" y="681" text-anchor="middle" class="font-sans proc-num">5.0</text>
+    <text x="1393" y="681" class="font-sans proc-title">Credit Risk Prediction</text>
+    <text x="1341" y="721" class="font-sans proc-item">&#8226; Load trained Random Forest model</text>
+    <text x="1341" y="745" class="font-sans proc-item">&#8226; Execute predict()</text>
+    <text x="1341" y="769" class="font-sans proc-item">&#8226; Execute predict_proba()</text>
+    <text x="1341" y="793" class="font-sans proc-item">&#8226; Generate credit risk prediction</text>
+  </g>
+
+  <!-- Process 6.0: Risk Analysis &amp; Reporting -->
+  <g filter="url(#shadow)">
+    <rect x="1735" y="655" width="305" height="170" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 1735 667 Q 1735 655 1747 655 L 2028 655 Q 2040 655 2040 667 L 2040 695 L 1735 695 Z" fill="#1B365D"/>
+    <line x1="1791" y1="655" x2="1791" y2="695" stroke="#476B99" stroke-width="1.5"/>
+    <text x="1763" y="681" text-anchor="middle" class="font-sans proc-num">6.0</text>
+    <text x="1803" y="681" class="font-sans proc-title">Risk Analysis &amp; Reporting</text>
+    <text x="1751" y="721" class="font-sans proc-item">&#8226; Classify risk: Low, Medium, High</text>
+    <text x="1751" y="745" class="font-sans proc-item">&#8226; Calculate risk probability</text>
+    <text x="1751" y="769" class="font-sans proc-item">&#8226; Prepare prediction analysis</text>
+  </g>
+
+  <!-- Process 7.0: Result Management -->
+  <g filter="url(#shadow)">
+    <rect x="1735" y="405" width="305" height="160" rx="12" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2.2"/>
+    <path d="M 1735 417 Q 1735 405 1747 405 L 2028 405 Q 2040 405 2040 417 L 2040 445 L 1735 445 Z" fill="#1B365D"/>
+    <line x1="1791" y1="405" x2="1791" y2="445" stroke="#476B99" stroke-width="1.5"/>
+    <text x="1763" y="431" text-anchor="middle" class="font-sans proc-num">7.0</text>
+    <text x="1803" y="431" class="font-sans proc-title">Result Management</text>
+    <text x="1751" y="471" class="font-sans proc-item">&#8226; Prepare JSON prediction response</text>
+    <text x="1751" y="495" class="font-sans proc-item">&#8226; Send results to React frontend</text>
+    <text x="1751" y="519" class="font-sans proc-item">&#8226; Display prediction results</text>
+  </g>
+
+  <!-- Data Store D1: User Database -->
+  <g filter="url(#shadow)">
+    <rect x="945" y="200" width="290" height="80" fill="#F0F6FC"/>
+    <rect x="945" y="200" width="54" height="80" fill="#2B5B84"/>
+    <!-- Open-ended DFD data store borders (top, bottom, left, internal divider; open right) -->
+    <line x1="945" y1="200" x2="1235" y2="200" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="945" y1="280" x2="1235" y2="280" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="945" y1="200" x2="945" y2="280" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="999" y1="200" x2="999" y2="280" stroke="#1B365D" stroke-width="2"/>
+    <text x="972.0" y="246.0" text-anchor="middle" class="font-sans ds-id">D1</text>
+    <text x="1117.0" y="232" text-anchor="middle" class="font-sans ds-title">User Database</text>
+    <text x="1117.0" y="256" text-anchor="middle" class="font-sans ds-sub">MySQL (Accounts &amp; Roles)</text>
+  </g>
+
+  <!-- Data Store D2: Customer / Loan Database -->
+  <g filter="url(#shadow)">
+    <rect x="945" y="445" width="290" height="80" fill="#F0F6FC"/>
+    <rect x="945" y="445" width="54" height="80" fill="#2B5B84"/>
+    <!-- Open-ended DFD data store borders (top, bottom, left, internal divider; open right) -->
+    <line x1="945" y1="445" x2="1235" y2="445" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="945" y1="525" x2="1235" y2="525" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="945" y1="445" x2="945" y2="525" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="999" y1="445" x2="999" y2="525" stroke="#1B365D" stroke-width="2"/>
+    <text x="972.0" y="491.0" text-anchor="middle" class="font-sans ds-id">D2</text>
+    <text x="1117.0" y="477" text-anchor="middle" class="font-sans ds-title">Customer / Loan Database</text>
+    <text x="1117.0" y="501" text-anchor="middle" class="font-sans ds-sub">MySQL (Borrower &amp; Loan Info)</text>
+  </g>
+
+  <!-- Data Store D3: Processed Banking Dataset -->
+  <g filter="url(#shadow)">
+    <rect x="495" y="925" width="280" height="80" fill="#F0F6FC"/>
+    <rect x="495" y="925" width="54" height="80" fill="#2B5B84"/>
+    <!-- Open-ended DFD data store borders (top, bottom, left, internal divider; open right) -->
+    <line x1="495" y1="925" x2="775" y2="925" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="495" y1="1005" x2="775" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="495" y1="925" x2="495" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="549" y1="925" x2="549" y2="1005" stroke="#1B365D" stroke-width="2"/>
+    <text x="522.0" y="971.0" text-anchor="middle" class="font-sans ds-id">D3</text>
+    <text x="662.0" y="957" text-anchor="middle" class="font-sans ds-title">Processed Banking Dataset</text>
+    <text x="662.0" y="981" text-anchor="middle" class="font-sans ds-sub">Cleaned PySpark Output</text>
+  </g>
+
+  <!-- Data Store D4: Trained Random Forest Model -->
+  <g filter="url(#shadow)">
+    <rect x="1345" y="925" width="280" height="80" fill="#F0F6FC"/>
+    <rect x="1345" y="925" width="54" height="80" fill="#2B5B84"/>
+    <!-- Open-ended DFD data store borders (top, bottom, left, internal divider; open right) -->
+    <line x1="1345" y1="925" x2="1625" y2="925" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1345" y1="1005" x2="1625" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1345" y1="925" x2="1345" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1399" y1="925" x2="1399" y2="1005" stroke="#1B365D" stroke-width="2"/>
+    <text x="1372.0" y="971.0" text-anchor="middle" class="font-sans ds-id">D4</text>
+    <text x="1512.0" y="957" text-anchor="middle" class="font-sans ds-title">Trained Random Forest Model</text>
+    <text x="1512.0" y="981" text-anchor="middle" class="font-sans ds-sub">Scikit-learn Model Artifact</text>
+  </g>
+
+  <!-- Data Store D5: Prediction Records -->
+  <g filter="url(#shadow)">
+    <rect x="1748" y="925" width="280" height="80" fill="#F0F6FC"/>
+    <rect x="1748" y="925" width="54" height="80" fill="#2B5B84"/>
+    <!-- Open-ended DFD data store borders (top, bottom, left, internal divider; open right) -->
+    <line x1="1748" y1="925" x2="2028" y2="925" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1748" y1="1005" x2="2028" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1748" y1="925" x2="1748" y2="1005" stroke="#1B365D" stroke-width="2.4"/>
+    <line x1="1802" y1="925" x2="1802" y2="1005" stroke="#1B365D" stroke-width="2"/>
+    <text x="1775.0" y="971.0" text-anchor="middle" class="font-sans ds-id">D5</text>
+    <text x="1915.0" y="957" text-anchor="middle" class="font-sans ds-title">Prediction Records</text>
+    <text x="1915.0" y="981" text-anchor="middle" class="font-sans ds-sub">MySQL (Stored Risk Results)</text>
+  </g>
+
+  <g>
+    <polyline points="345,222 485,222" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="485,222 475,217.5 475,226.5" fill="#1E293B"/>
+    
+    <rect x="354.6" y="200.0" width="120.8" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="415" y="214" text-anchor="middle" class="font-sans flow-label">Login credentials</text>
+  </g>
+
+  <g>
+    <polyline points="485,265 345,265" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="345,265 355,260.5 355,269.5" fill="#1E293B"/>
+    
+    <rect x="341.8" y="272.0" width="146.4" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="415" y="286" text-anchor="middle" class="font-sans flow-label">Authentication status</text>
+  </g>
+
+  <g>
+    <polyline points="805,240 945,240" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="945,240 935,235.5 935,244.5" fill="#1E293B"/>
+    <polygon points="805,240 815,235.5 815,244.5" fill="#1E293B"/>
+    <rect x="817.8" y="208.0" width="114.4" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="875" y="222" text-anchor="middle" class="font-sans flow-label">Account lookup &amp;</text>
+    <text x="875" y="238" text-anchor="middle" class="font-sans flow-label">user information</text>
+  </g>
+
+  <g>
+    <polyline points="1890,185 1890,138 645,138 645,160" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="645,160 640.5,150 649.5,150" fill="#1E293B"/>
+    
+    <rect x="1179.0" y="119.0" width="172.0" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1265" y="133" text-anchor="middle" class="font-sans flow-label">Administrator credentials</text>
+  </g>
+
+  <g>
+    <polyline points="205,300 205,460 485,460" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="485,460 475,455.5 475,464.5" fill="#1E293B"/>
+    
+    <rect x="262.2" y="438.0" width="165.6" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="345" y="452" text-anchor="middle" class="font-sans flow-label">Customer &amp; loan requests</text>
+  </g>
+
+  <g>
+    <polyline points="485,505 145,505 145,300" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="145,300 140.5,310 149.5,310" fill="#1E293B"/>
+    
+    <rect x="257.8" y="512.0" width="114.4" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="315" y="526" text-anchor="middle" class="font-sans flow-label">Customer records</text>
+  </g>
+
+  <g>
+    <polyline points="805,485 945,485" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="945,485 935,480.5 935,489.5" fill="#1E293B"/>
+    <polygon points="805,485 815,480.5 815,489.5" fill="#1E293B"/>
+    <rect x="817.8" y="462.0" width="114.4" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="875" y="476" text-anchor="middle" class="font-sans flow-label">Customer records</text>
+  </g>
+
+  <g>
+    <polyline points="345,740 465,740" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="465,740 455,735.5 455,744.5" fill="#1E293B"/>
+    
+    <rect x="347.8" y="714.0" width="114.4" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="405" y="728" text-anchor="middle" class="font-sans flow-label">Raw banking data</text>
+  </g>
+
+  <g>
+    <polyline points="635,825 635,925" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="635,925 630.5,915 639.5,915" fill="#1E293B"/>
+    
+    <rect x="536.2" y="866.0" width="197.6" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="635" y="880" text-anchor="middle" class="font-sans flow-label">Cleaned &amp; transformed records</text>
+  </g>
+
+  <g>
+    <polyline points="775,965 845,965 845,740 895,740" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="895,740 885,735.5 885,744.5" fill="#1E293B"/>
+    
+    <rect x="781.4" y="846.0" width="127.2" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="845" y="860" text-anchor="middle" class="font-sans flow-label">Processed borrower</text>
+    <text x="845" y="876" text-anchor="middle" class="font-sans flow-label">information</text>
+  </g>
+
+  <g>
+    <polyline points="1235,740 1325,740" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1325,740 1315,735.5 1315,744.5" fill="#1E293B"/>
+    
+    <rect x="1226.0" y="690.0" width="108.0" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1280" y="704" text-anchor="middle" class="font-sans flow-label">Validated model</text>
+    <text x="1280" y="720" text-anchor="middle" class="font-sans flow-label">feature row</text>
+  </g>
+
+  <g>
+    <polyline points="1485,925 1485,825" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1485,825 1480.5,835 1489.5,835" fill="#1E293B"/>
+    
+    <rect x="1408.6" y="866.0" width="152.8" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1485" y="880" text-anchor="middle" class="font-sans flow-label">Trained model artifact</text>
+  </g>
+
+  <g>
+    <polyline points="1645,740 1735,740" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1735,740 1725,735.5 1725,744.5" fill="#1E293B"/>
+    
+    <rect x="1645.6" y="690.0" width="88.8" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1690" y="704" text-anchor="middle" class="font-sans flow-label">Risk class &amp;</text>
+    <text x="1690" y="720" text-anchor="middle" class="font-sans flow-label">probability</text>
+  </g>
+
+  <g>
+    <polyline points="1888,825 1888,925" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1888,925 1883.5,915 1892.5,915" fill="#1E293B"/>
+    
+    <rect x="1827.6" y="866.0" width="120.8" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1888" y="880" text-anchor="middle" class="font-sans flow-label">Prediction output</text>
+  </g>
+
+  <g>
+    <polyline points="1888,655 1888,565" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1888,565 1883.5,575 1892.5,575" fill="#1E293B"/>
+    
+    <rect x="1795.6" y="601.0" width="184.8" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1888" y="615" text-anchor="middle" class="font-sans flow-label">Risk category &amp; probability</text>
+  </g>
+
+  <g>
+    <polyline points="1825,300 1825,405" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1825,405 1820.5,395 1829.5,395" fill="#1E293B"/>
+    
+    <rect x="1717.4" y="341.0" width="101.6" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1815" y="355" text-anchor="end" class="font-sans flow-label">Authorized</text>
+    <text x="1815" y="371" text-anchor="end" class="font-sans flow-label">report request</text>
+  </g>
+
+  <g>
+    <polyline points="1945,405 1945,300" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="1945,300 1940.5,310 1949.5,310" fill="#1E293B"/>
+    
+    <rect x="1951.0" y="341.0" width="95.2" height="38.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1955" y="355" text-anchor="start" class="font-sans flow-label">Report &amp;</text>
+    <text x="1955" y="371" text-anchor="start" class="font-sans flow-label">access status</text>
+  </g>
+
+  <g>
+    <polyline points="1735,445 1665,445 1665,356 275,356 275,300" fill="none" stroke="#1E293B" stroke-width="2.1" stroke-linejoin="round"/>
+    <polygon points="275,300 270.5,310 279.5,310" fill="#1E293B"/>
+    
+    <rect x="898.8" y="336.0" width="242.4" height="20.0" rx="3" fill="#FFFFFF" fill-opacity="0.92"/>
+    <text x="1020" y="350" text-anchor="middle" class="font-sans flow-label">JSON response and prediction results</text>
+  </g>
+
+  <!-- Bottom Legend & Technology Stack Panel -->
+  <rect x="52" y="1095" width="1060" height="335" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="52" y="1095" width="1060" height="36" rx="8" fill="#D4E4F4"/>
+  <rect x="52" y="1119" width="1060" height="12" fill="#D4E4F4"/>
+  <text x="72" y="1119" class="font-sans legend-hdr">DFD NOTATION LEGEND &amp; CONVENTIONS</text>
+
+  <!-- Symbol 1: External Entity -->
+  <rect x="76" y="1153" width="130" height="46" rx="3" fill="#E6F4F1" stroke="#0D5C56" stroke-width="2"/>
+  <rect x="76" y="1153" width="130" height="18" rx="3" fill="#0F766E"/>
+  <text x="141" y="1166" text-anchor="middle" class="font-sans" style="font-size:11px;font-weight:700;fill:#fff;">External Entity</text>
+  <text x="224" y="1171" class="font-sans legend-bold">External Entity (Rectangle)</text>
+  <text x="224" y="1190" class="font-sans legend-txt">Actor or external data source interacting with the system.</text>
+
+  <!-- Symbol 2: Process -->
+  <rect x="76" y="1217" width="130" height="48" rx="10" fill="#EBF3FA" stroke="#2B5B84" stroke-width="2"/>
+  <path d="M 76 1227 Q 76 1217 86 1217 L 196 1217 Q 206 1217 206 1227 L 206 1237 L 76 1237 Z" fill="#1B365D"/>
+  <text x="141" y="1231" text-anchor="middle" class="font-sans" style="font-size:11px;font-weight:700;fill:#fff;">N.0 Process</text>
+  <text x="224" y="1236" class="font-sans legend-bold">System Process (Numbered Rounded Box)</text>
+  <text x="224" y="1255" class="font-sans legend-txt">Transforms incoming data flows into validated outputs (1.0 &#8211; 7.0).</text>
+
+  <!-- Symbol 3: Data Store -->
+  <rect x="76" y="1283" width="130" height="42" fill="#F0F6FC"/>
+  <rect x="76" y="1283" width="32" height="42" fill="#2B5B84"/>
+  <line x1="76" y1="1283" x2="206" y2="1283" stroke="#1B365D" stroke-width="2.2"/>
+  <line x1="76" y1="1325" x2="206" y2="1325" stroke="#1B365D" stroke-width="2.2"/>
+  <line x1="76" y1="1283" x2="76" y2="1325" stroke="#1B365D" stroke-width="2.2"/>
+  <line x1="108" y1="1283" x2="108" y2="1325" stroke="#1B365D" stroke-width="1.8"/>
+  <text x="92" y="1309" text-anchor="middle" class="font-sans" style="font-size:12px;font-weight:700;fill:#fff;">Dn</text>
+  <text x="157" y="1309" text-anchor="middle" class="font-sans" style="font-size:11.5px;font-weight:700;fill:#122643;">Data Store</text>
+  <text x="224" y="1300" class="font-sans legend-bold">Data Store (Open-Ended Rectangle)</text>
+  <text x="224" y="1319" class="font-sans legend-txt">Persistent repository or model/dataset store (D1 &#8211; D5).</text>
+
+  <!-- Symbol 4: Data Flow -->
+  <line x1="76" y1="1361" x2="200" y2="1361" stroke="#1E293B" stroke-width="2.2"/>
+  <polygon points="204,1361 194,1356 194,1366" fill="#1E293B"/>
+  <text x="224" y="1358" class="font-sans legend-bold">Data Flow (Labelled Directional Arrow)</text>
+  <text x="224" y="1377" class="font-sans legend-txt">Direction and payload of data moving between entities, processes, and stores.</text>
+
+  <!-- DFD Rules Note -->
+  <text x="76" y="1409" class="font-sans meta">Strict DFD Compliance: No direct Entity&#8596;Entity or Store&#8596;Store flows; no external entity directly accesses a data store.</text>
+
+  <!-- Technology Stack Panel -->
+  <rect x="1142" y="1095" width="906" height="335" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.6"/>
+  <rect x="1142" y="1095" width="906" height="36" rx="8" fill="#D4E4F4"/>
+  <rect x="1142" y="1119" width="906" height="12" fill="#D4E4F4"/>
+  <text x="1164" y="1119" class="font-sans legend-hdr">SYSTEM TECHNOLOGY STACK &amp; IMPLEMENTATION MAPPING</text>
+
+  <text x="1164" y="1165" class="font-sans legend-bold">Frontend Layer:</text>
+  <text x="1370" y="1165" class="font-sans legend-txt">React.js (Interactive UI, Prediction &amp; Report Display &#8211; Process 7.0)</text>
+
+  <text x="1164" y="1207" class="font-sans legend-bold">Backend API Layer:</text>
+  <text x="1370" y="1207" class="font-sans legend-txt">Python, FastAPI (Auth, Customer Mgmt, Inference API &#8211; Processes 1.0, 2.0, 4.0&#8211;7.0)</text>
+
+  <text x="1164" y="1249" class="font-sans legend-bold">Machine Learning:</text>
+  <text x="1370" y="1249" class="font-sans legend-txt">Scikit-learn Random Forest Classifier (predict(), predict_proba() &#8211; Process 5.0, D4)</text>
+
+  <text x="1164" y="1291" class="font-sans legend-bold">Data Engineering:</text>
+  <text x="1370" y="1291" class="font-sans legend-txt">Apache Spark / PySpark (Dataset Ingestion, Cleaning &amp; Transformation &#8211; Process 3.0, D3)</text>
+
+  <text x="1164" y="1333" class="font-sans legend-bold">Database Layer:</text>
+  <text x="1370" y="1333" class="font-sans legend-txt">MySQL (User Accounts, Customer &amp; Loan Records, Prediction History &#8211; D1, D2, D5)</text>
+
+  <line x1="1164" y1="1361" x2="2024" y2="1361" stroke="#CBD5E1" stroke-width="1.2"/>
+  <text x="1164" y="1389" class="font-sans legend-bold">Risk Output Classes:</text>
+  <text x="1370" y="1389" class="font-sans legend-txt">Low Risk  |  Medium Risk  |  High Risk  (with calibrated risk probability)</text>
+  <text x="1164" y="1411" class="font-sans meta">Project: BANKRISK AI &#8211; Final-Year B.Tech Computer Science &amp; Engineering Documentation</text>
+</svg>

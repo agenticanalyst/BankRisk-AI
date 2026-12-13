@@ -1,0 +1,5 @@
+Metric,Score
+Accuracy,0.895
+Mean Cross Validation F1,0.8738805119153286
+Cross Validation Std,0.030210448986050978
+Macro ROC-AUC OVR,0.9738889089055665
