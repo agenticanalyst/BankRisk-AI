@@ -43,7 +43,7 @@ export function AuthProvider({ children }) {
 
     try {
       const profileResponse = await fetch(
-        `${import.meta.env.VITE_API_URL || '/backend-api'}/auth/me`,
+        `${import.meta.env.VITE_API_URL || '/api'}/auth/me`,
         {
           headers: {
             Authorization: `Bearer ${response.data.access_token}`
