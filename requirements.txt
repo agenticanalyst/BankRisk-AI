@@ -10,7 +10,7 @@ joblib
 numpy
 pandas
 psutil
-pwdlib
+pwdlib[argon2]==0.4.2
 PyJWT
 pydantic==2.13.5
 pydantic_core==2.46.5
